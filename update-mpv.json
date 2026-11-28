@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 135,
-  "version_name": "0.2.185",
+  "version_code": 136,
+  "version_name": "0.2.186",
   "min_sdk": 23,
-  "size": 48999021,
-  "sha256": "308e873b41ed05c39e8ee402ef3a43ea782c4356f1ecc22879ef9d54214a34e8",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.185/hongguo-tv-mpv-0.2.185.apk",
-  "release_notes": "# 红果短剧 v0.2.185\n\n- Android 标准版和 Android 5 兼容版新增“设置 → 播放方式”，可选择“自动（默认）”或“原生播放器优先”。\n- 选择原生播放器优先后，从下一次切集、切剧、切换清晰度或重试开始生效；原生播放失败时自动尝试 HTML5。\n- 修复分季信息不完整时的续播判断，减少错误跳集或关联到其他作品的情况。\n- 优化推荐预览进入播放时的详情补全，分季列表加载失败时保留手动选择入口。",
-  "published_at": "2026-11-28T01:59:28.110736+00:00"
+  "size": 49003572,
+  "sha256": "2c4756d41a1a0f92cacd0dee3d254c51402c72fa5b5c1dbde042b47862d7cf8f",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.186/hongguo-tv-mpv-0.2.186.apk",
+  "release_notes": "# 红果短剧 v0.2.186\n\n- 修复首页 ID-only 入口缺少 `content_type`，确保下一集预取使用正确的身份参数。\n- Android 标准版选择“原生播放器优先”时，同剧切集复用 Media3 播放器和 Surface，减少重复初始化。\n- 记录成功的 HEVC 软解编码档，后续遇到相同编码档时直接尝试软解，减少重复硬解失败。\n- webOS 预取下一集遇到临时 HTTP 5xx 时，在限定时间窗口内自动重试，减少自动切集等待。",
+  "published_at": "2026-11-28T23:28:20.019970+00:00"
 }
