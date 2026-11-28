@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.185",
-  "version_code": 120,
-  "release_notes": "# 红果短剧桌面版 0.2.185（macOS / Windows）\n\n- 修复分季信息不完整时的续播判断，减少错误跳集或关联到其他作品的情况。\n- 优化推荐预览进入播放时的详情补全，分季列表加载失败时保留手动选择入口。",
+  "version_name": "0.2.186",
+  "version_code": 121,
+  "release_notes": "# 红果短剧桌面版 0.2.186（macOS / Windows）\n\n- 修复同剧切集时播放器重复初始化的问题，减少切集等待和重复解码尝试。\n- 优化 HEVC 软解回退记忆，减少同一编码档重复触发硬解失败。\n- webOS 预取下一集遇到临时网关错误时，在限定窗口内自动重试。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.185-macos-universal.zip",
-      "size": 26040409,
-      "sha256": "96ee235adf63c5289a35b8126812ec442531cd6b2448a7dc17d7a894ecf2306a",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.185/hongguo-desktop-0.2.185-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.186-macos-universal.zip",
+      "size": 26041663,
+      "sha256": "5f7f0998e25cf7723689ed0da04dc9a39fbd2b370d3d9484aa5ce0fda5867bf3",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.186/hongguo-desktop-0.2.186-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.185-windows-x64.zip",
-      "size": 32670207,
-      "sha256": "2080bfc90ba2568493b3dfceedabe1fd54ee50215ebb96a3679cd000ba603fc4",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.185/hongguo-desktop-0.2.185-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.186-windows-x64.zip",
+      "size": 32670858,
+      "sha256": "2f89afb37ae5f945c2db485abfe9da15546953ebf28cdb812b1481cef18ea052",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.186/hongguo-desktop-0.2.186-windows-x64.zip"
     }
   }
 }
