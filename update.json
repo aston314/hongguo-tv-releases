@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "standard",
   "package_name": "rocks.aston.hongguotv",
-  "version_code": 185,
-  "version_name": "0.2.186",
+  "version_code": 186,
+  "version_name": "0.2.187",
   "min_sdk": 23,
-  "size": 31038598,
-  "sha256": "bed4b311ede9db351d6366c19bab651ad681bc8cb3b36081002199428d0fd241",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.186/hongguo-tv-0.2.186.apk",
-  "release_notes": "# 红果短剧 v0.2.186\n\n- 修复首页 ID-only 入口缺少 `content_type`，确保下一集预取使用正确的身份参数。\n- Android 标准版选择“原生播放器优先”时，同剧切集复用 Media3 播放器和 Surface，减少重复初始化。\n- 记录成功的 HEVC 软解编码档，后续遇到相同编码档时直接尝试软解，减少重复硬解失败。\n- webOS 预取下一集遇到临时 HTTP 5xx 时，在限定时间窗口内自动重试，减少自动切集等待。",
-  "published_at": "2026-11-28T23:28:19.403205+00:00"
+  "size": 31055804,
+  "sha256": "a08e8fb8e5560d0ce51992a65f4dede0681708c7f02a3e0d388ebb3c08f592c4",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.187/hongguo-tv-0.2.187.apk",
+  "release_notes": "# 红果短剧 v0.2.187\n\n- Android 标准版为 Media3 增加受限的下一集预取接管；条件不满足时沿用原有切集流程。\n- 优化 Android HEVC 软件解码回退记忆，减少相同编码档反复触发失败的硬解尝试。\n- 修复 Windows 切换全屏或小窗后播放控件偶尔不显示的问题，切换时不重载或暂停视频。\n- 修复 Linux 窗口失焦或遮挡时自动切集的绘制等待可能卡住的问题。",
+  "published_at": "2026-12-02T17:14:51.898320+00:00"
 }
