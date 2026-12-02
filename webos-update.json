@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.186",
-  "release_tag": "webos-v0.2.186-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.186-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.186\n\n- 修复下一集预取遇到临时网关错误后不重试的问题，减少自动切集等待。\n- 保持共享预取流程和 Range 模式不变，仅对临时 5xx 做限定重试。\n\n沿用现有 HTML5 播放流程，未新增电视真机验收结论。",
-  "artifact_name": "hongguo-webos-0.2.186-test.27.ipk",
-  "artifact_size": 2752858,
-  "artifact_sha256": "55c81ed1744a2f417cc2df3ee9f70ae7d702191963e7c6a8ccddefff1c394d8d"
+  "version_name": "0.2.187",
+  "release_tag": "webos-v0.2.187-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.187-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.187\n\n- 更新至共享主线 0.2.187，沿用现有 HTML5 播放流程。\n- 本版没有新增 webOS 专属播放策略；仍需在目标电视上进行安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.187-test.27.ipk",
+  "artifact_size": 2755162,
+  "artifact_sha256": "08046734f5b710d083511ae93526684a19df8d8ebbb0f0cd856c0697db3db8be"
 }
