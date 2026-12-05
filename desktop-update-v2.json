@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.187",
-  "version_code": 122,
-  "release_notes": "# 红果短剧桌面版 0.2.187（macOS / Windows）\n\n- 修复 Windows 切换全屏或小窗后播放控件偶尔消失的问题；布局更新不会重载或暂停视频。",
+  "version_name": "0.2.188",
+  "version_code": 123,
+  "release_notes": "# 红果短剧桌面版 0.2.188（macOS / Windows）\n\n- 修复部分剧集仅首集可播、后续选集及历史续播失败的问题，恢复完整分集目录与点赞、收藏、评论统计。\n- 修复 Windows 最大化退出全屏后底部按钮和侧栏内容被裁切的问题，窗口切换保留原视频播放。\n- 修复 Windows 主程序异常结束后核心进程残留的问题。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.187-macos-universal.zip",
-      "size": 26050030,
-      "sha256": "04a2f7e64b53b99ca7aae870aae29d1a6ec8b187a46e669029d46cbe47f6ab3f",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.187/hongguo-desktop-0.2.187-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.188-macos-universal.zip",
+      "size": 26053190,
+      "sha256": "4a10570bd9e2ca8e9754ad63c5a0e13a191c8ae9ec57594d9c8b41257882d0dc",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.188/hongguo-desktop-0.2.188-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.187-windows-x64.zip",
-      "size": 32673617,
-      "sha256": "f5f0c443a9bbb8e5b8bf99165e257757984c49cae5ca93ce9d43a155c8167b1f",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.187/hongguo-desktop-0.2.187-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.188-windows-x64.zip",
+      "size": 32678250,
+      "sha256": "a36348f7a0847e6a3a3bb5499b2a3c9e7f8c499a8a604779229eef125a05285b",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.188/hongguo-desktop-0.2.188-windows-x64.zip"
     }
   }
 }
