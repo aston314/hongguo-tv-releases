@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 137,
-  "version_name": "0.2.187",
+  "version_code": 138,
+  "version_name": "0.2.188",
   "min_sdk": 23,
-  "size": 49020572,
-  "sha256": "4ec581e0aa2610343b0306ed56152217293d6e41539a6bccf085abfb1fc34120",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.187/hongguo-tv-mpv-0.2.187.apk",
-  "release_notes": "# 红果短剧 v0.2.187\n\n- Android 标准版为 Media3 增加受限的下一集预取接管；条件不满足时沿用原有切集流程。\n- 优化 Android HEVC 软件解码回退记忆，减少相同编码档反复触发失败的硬解尝试。\n- 修复 Windows 切换全屏或小窗后播放控件偶尔不显示的问题，切换时不重载或暂停视频。\n- 修复 Linux 窗口失焦或遮挡时自动切集的绘制等待可能卡住的问题。",
-  "published_at": "2026-12-02T17:14:52.553439+00:00"
+  "size": 49025000,
+  "sha256": "d12df21f0ec9523d490909ee76addfeda21fd0d14c67f8ec828a25c5a4b6870f",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.188/hongguo-tv-mpv-0.2.188.apk",
+  "release_notes": "# 红果短剧 v0.2.188\n\n- 修复部分剧集仅首集可播、后续选集及历史续播失败的问题，恢复完整分集目录。\n- 恢复播放器中的点赞、收藏和评论统计；Android、桌面及 webOS 同步修复。\n- 修复 Windows 最大化窗口退出全屏后，底部播放按钮和侧栏内容被裁切的问题。\n- 修复 Windows 主程序异常结束后核心进程残留的问题。",
+  "published_at": "2026-12-05T01:20:32.614620+00:00"
 }
