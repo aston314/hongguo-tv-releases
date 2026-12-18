@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 187,
-  "version_name": "0.2.188",
+  "version_code": 188,
+  "version_name": "0.2.189",
   "min_sdk": 21,
-  "size": 31064857,
-  "sha256": "e297d16985d5fb4c158231e6cbe6cdff8bb177ad645b13af734f6f9587577f5b",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.188/hongguo-tv-android5-0.2.188.apk",
-  "release_notes": "# 红果短剧 v0.2.188\n\n- 修复部分剧集仅首集可播、后续选集及历史续播失败的问题，恢复完整分集目录。\n- 恢复播放器中的点赞、收藏和评论统计；Android、桌面及 webOS 同步修复。\n- 修复 Windows 最大化窗口退出全屏后，底部播放按钮和侧栏内容被裁切的问题。\n- 修复 Windows 主程序异常结束后核心进程残留的问题。",
-  "published_at": "2026-12-05T01:20:33.060458+00:00"
+  "size": 31068099,
+  "sha256": "783e80d60161680030d373597e358cff5f5e71232138ee9b94f962f1f8ae9c9d",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.189/hongguo-tv-android5-0.2.189.apk",
+  "release_notes": "# 红果短剧 v0.2.189\n\n- 修复剧集详情接口异常时后续选集失败的问题，自动回退读取完整分集目录，恢复后续选集与历史续播。\n- 修复更新提醒列表刷新时焦点意外消失的问题。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-18T04:15:04.922724+00:00"
 }
