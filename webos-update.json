@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.188",
-  "release_tag": "webos-v0.2.188-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.188-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.188\n\n- 修复详情接口签名，恢复完整分集目录、后续选集及历史续播。\n- 恢复播放器中的点赞、收藏和评论统计，沿用现有 HTML5 播放流程。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
-  "artifact_name": "hongguo-webos-0.2.188-test.27.ipk",
-  "artifact_size": 2755416,
-  "artifact_sha256": "044ff184254fc9c22e998b1a84710ebc66321394d2e00fc514509dd03669ec06"
+  "version_name": "0.2.189",
+  "release_tag": "webos-v0.2.189-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.189-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.189\n\n- 修复剧集详情接口异常时后续选集失败的问题，自动回退读取完整分集目录，恢复历史续播。\n- 修复更新提醒列表刷新时焦点意外消失的问题，沿用现有 HTML5 播放流程。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.189-test.27.ipk",
+  "artifact_size": 2755588,
+  "artifact_sha256": "f61fce33198745c48f6c2dbd717fdaa768fc9e27f43af0b5e778d91df4a0833a"
 }
