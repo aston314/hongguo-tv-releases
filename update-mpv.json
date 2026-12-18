@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 139,
-  "version_name": "0.2.189",
+  "version_code": 140,
+  "version_name": "0.2.190",
   "min_sdk": 23,
-  "size": 49027835,
-  "sha256": "f92b9496574cba85de0096ba9745cd5677f178e5ec38fc7edd74b0a8ee6d22c7",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.189/hongguo-tv-mpv-0.2.189.apk",
-  "release_notes": "# 红果短剧 v0.2.189\n\n- 修复剧集详情接口异常时后续选集失败的问题，自动回退读取完整分集目录，恢复后续选集与历史续播。\n- 修复更新提醒列表刷新时焦点意外消失的问题。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-18T04:15:04.444493+00:00"
+  "size": 49322163,
+  "sha256": "853e9e9f3ccfd440db70ce048f51392fe677616dff09ce8312a4e0ead2bbc60e",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.190/hongguo-tv-mpv-0.2.190.apk",
+  "release_notes": "# 红果短剧 v0.2.190\n\n- 修复详情接口异常时后续选集和历史续播无法恢复的问题；原目录接口均不可用时，会尝试备用目录读取并校验完整集数。\n- 保留原有目录读取优先顺序，仅在原接口失败或返回无效数据时启用备用路径。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-18T16:38:50.971851+00:00"
 }
