@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.189",
-  "version_code": 124,
-  "release_notes": "# 红果短剧桌面版 0.2.189（macOS / Windows）\n\n- 修复剧集详情接口异常时后续选集失败的问题，自动回退读取完整分集目录，恢复历史续播。\n- 修复更新提醒列表刷新时焦点意外消失的问题。",
+  "version_name": "0.2.190",
+  "version_code": 125,
+  "release_notes": "# 红果短剧桌面版 0.2.190（macOS / Windows）\n\n- 修复详情接口异常时后续选集和历史续播无法恢复的问题；原目录接口均不可用时，会尝试备用目录读取并校验完整集数。\n- 保留原有目录读取优先顺序，仅在原接口失败或返回无效数据时启用备用路径。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.189-macos-universal.zip",
-      "size": 26056433,
-      "sha256": "0b7927bd09184c99e783637ee84cd87e9ec0f733e41525306fc035894f15d3a4",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.189/hongguo-desktop-0.2.189-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.190-macos-universal.zip",
+      "size": 26246936,
+      "sha256": "7587250ae8166bdeeb757fb4e7c9968651f18cd66bdacc9c7edd6ba8c3588a7e",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.190/hongguo-desktop-0.2.190-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.189-windows-x64.zip",
-      "size": 32679244,
-      "sha256": "cfab85baf392383f433724d0add80bc49b0070080b6e35d22210cea744f72b09",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.189/hongguo-desktop-0.2.189-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.190-windows-x64.zip",
+      "size": 32774287,
+      "sha256": "f6956ac7197e8cf52d81f9c43fa3d6d334b81d4e01e6efc64651fe1d7107c527",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.190/hongguo-desktop-0.2.190-windows-x64.zip"
     }
   }
 }
