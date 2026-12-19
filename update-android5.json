@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 189,
-  "version_name": "0.2.190",
+  "version_code": 190,
+  "version_name": "0.2.191",
   "min_sdk": 21,
-  "size": 31362733,
-  "sha256": "57c91cfc1148b201103b3a56c97a85903d3633127eb915a5b28227efba64760c",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.190/hongguo-tv-android5-0.2.190.apk",
-  "release_notes": "# 红果短剧 v0.2.190\n\n- 修复详情接口异常时后续选集和历史续播无法恢复的问题；原目录接口均不可用时，会尝试备用目录读取并校验完整集数。\n- 保留原有目录读取优先顺序，仅在原接口失败或返回无效数据时启用备用路径。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-18T16:38:51.457881+00:00"
+  "size": 31364823,
+  "sha256": "199e868623c7ea6f02f45feba7e5cbc3f74b8ffdcde695a40d7434879aa23df5",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.191/hongguo-tv-android5-0.2.191.apk",
+  "release_notes": "# 红果短剧 v0.2.191\n\n- 修复播放器中点赞、评论和收藏数据无法显示的问题。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-19T01:34:23.196146+00:00"
 }
