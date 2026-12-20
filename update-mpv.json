@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 141,
-  "version_name": "0.2.191",
+  "version_code": 142,
+  "version_name": "0.2.192",
   "min_sdk": 23,
-  "size": 49323726,
-  "sha256": "fff77082997f69ede624429869bf8b4f4c9c45e22f32522be556a6dc229090ff",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.191/hongguo-tv-mpv-0.2.191.apk",
-  "release_notes": "# 红果短剧 v0.2.191\n\n- 修复播放器中点赞、评论和收藏数据无法显示的问题。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-19T01:34:22.749755+00:00"
+  "size": 49324891,
+  "sha256": "f40659383a64b91432942db16649f529e9d053900e33c69f80b5e7aee9f6ef8d",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.192/hongguo-tv-mpv-0.2.192.apk",
+  "release_notes": "# 红果短剧 v0.2.192\n\n- 普通内容页移除顶部空白区域并将页面内容上移；推荐页和播放器页保留各自的顶部信息。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-20T08:34:43.511906+00:00"
 }
