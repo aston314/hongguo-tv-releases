@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.191",
-  "release_tag": "webos-v0.2.191-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.191-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.191\n\n- 修复播放器中点赞、评论和收藏数据无法显示的问题，继续使用现有 HTML5 播放流程。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
-  "artifact_name": "hongguo-webos-0.2.191-test.27.ipk",
-  "artifact_size": 2758886,
-  "artifact_sha256": "b5f235e4039cd27539cea1ce02f0d85badde76e2a0db9e2883deae9c181e2d33"
+  "version_name": "0.2.192",
+  "release_tag": "webos-v0.2.192-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.192-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.192\n\n- 普通内容页移除空白顶部栏，页面内容上移；推荐页和播放器页保留各自的顶部信息，继续使用现有 HTML5 播放流程。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.192-test.27.ipk",
+  "artifact_size": 2758964,
+  "artifact_sha256": "936cad6d18fd738d266d4749beff562cbdf22c4a3bf4b549e23f64d9744e18b3"
 }
