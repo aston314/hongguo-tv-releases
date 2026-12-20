@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 190,
-  "version_name": "0.2.191",
+  "version_code": 191,
+  "version_name": "0.2.192",
   "min_sdk": 21,
-  "size": 31364823,
-  "sha256": "199e868623c7ea6f02f45feba7e5cbc3f74b8ffdcde695a40d7434879aa23df5",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.191/hongguo-tv-android5-0.2.191.apk",
-  "release_notes": "# 红果短剧 v0.2.191\n\n- 修复播放器中点赞、评论和收藏数据无法显示的问题。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-19T01:34:23.196146+00:00"
+  "size": 31364236,
+  "sha256": "8f2c0c6e0a9a0bb5b2fb56ee29dda43401f3c55a580dda90c00af74d1dbf3fa4",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.192/hongguo-tv-android5-0.2.192.apk",
+  "release_notes": "# 红果短剧 v0.2.192\n\n- 普通内容页移除顶部空白区域并将页面内容上移；推荐页和播放器页保留各自的顶部信息。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-20T08:34:43.959502+00:00"
 }
