@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.194",
-  "version_code": 129,
-  "release_notes": "# 红果短剧桌面版 0.2.194（macOS / Windows）\n\n- 修复历史与收藏独立同步，避免已删除的历史记录被重新生成。\n- 过滤官方已删除记录和异常剧集 ID，统一空记录页面样式并简化更新提醒页。\n- 优化详情页选集布局，按钮自适应铺满可用宽度，减少右侧空白。\n- 保留旧版 WebView 的兼容布局。",
+  "version_name": "0.2.195",
+  "version_code": 130,
+  "release_notes": "# 红果短剧桌面版 0.2.195（macOS / Windows）\n\n- 修复已登录用户使用 AI 搜剧时请求被拒绝的问题：请求不再携带账号登录凭据，同时保留设备身份签名。\n- AI 搜剧输入弹窗的边框、底色和圆角统一为应用默认弹窗样式。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.194-macos-universal.zip",
-      "size": 26296864,
-      "sha256": "cd4737ec836a5aa97caba31df5c7c7d74fb833b0ef53eb1f6717e6b7f7ca0839",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.194/hongguo-desktop-0.2.194-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.195-macos-universal.zip",
+      "size": 26298153,
+      "sha256": "3c1202bc2a674d094c47153ce1388156c521ac5416ab805f438e03331e9d5178",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.195/hongguo-desktop-0.2.195-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.194-windows-x64.zip",
-      "size": 32803755,
-      "sha256": "faa9972ba66eff9c3cd08d40be2239cf042533a66dd69b88fde6820b1fe926e4",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.194/hongguo-desktop-0.2.194-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.195-windows-x64.zip",
+      "size": 32804681,
+      "sha256": "75bb8a45f62a4cd00a1668f187ceb94ad3b9c9475899359c4cc7a16408458ca9",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.195/hongguo-desktop-0.2.195-windows-x64.zip"
     }
   }
 }
