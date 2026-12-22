@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 193,
-  "version_name": "0.2.194",
+  "version_code": 194,
+  "version_name": "0.2.195",
   "min_sdk": 21,
-  "size": 31432886,
-  "sha256": "2e23228465fed990109d4aec667ffa773f45ae229dcadc77e4a8a27668b55298",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.194/hongguo-tv-android5-0.2.194.apk",
-  "release_notes": "# 红果短剧 v0.2.194\n\n- 新增 AI 搜剧独立输入弹窗，避免普通搜索联想干扰，并补齐中、繁、日文案。\n- 增加新剧预约官方榜，登录用户可直接预约。\n- 修复云端同步脏数据：过滤官方已删除记录和全 0 异常剧集 ID，避免旧进度复活。\n- 统一历史、收藏、点赞、追更和更新提醒的空记录样式，简化更新提醒页标题区域。\n- Android TV、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-22T04:21:49.280369+00:00"
+  "size": 31433383,
+  "sha256": "1ce4bec2de077a46cf7cdc4162f0c668e8da2b9ec22bc38ba4ace9bb1d7b1151",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.195/hongguo-tv-android5-0.2.195.apk",
+  "release_notes": "# 红果短剧 v0.2.195\n\n- 修复已登录用户使用 AI 搜剧时请求被拒绝的问题：请求不再携带账号登录凭据，同时保留设备身份签名。\n- AI 搜剧输入弹窗的边框、底色和圆角统一为应用默认弹窗样式。\n- Android TV、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-22T15:50:38.076114+00:00"
 }
