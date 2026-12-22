@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 191,
-  "version_name": "0.2.192",
+  "version_code": 192,
+  "version_name": "0.2.193",
   "min_sdk": 21,
-  "size": 31364236,
-  "sha256": "8f2c0c6e0a9a0bb5b2fb56ee29dda43401f3c55a580dda90c00af74d1dbf3fa4",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.192/hongguo-tv-android5-0.2.192.apk",
-  "release_notes": "# 红果短剧 v0.2.192\n\n- 普通内容页移除顶部空白区域并将页面内容上移；推荐页和播放器页保留各自的顶部信息。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-20T08:34:43.959502+00:00"
+  "size": 31366209,
+  "sha256": "623f67a41677492ca7088f06c13072b39fc41a0ee637e44965af3bee43056b09",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.193/hongguo-tv-android5-0.2.193.apk",
+  "release_notes": "# 红果短剧 v0.2.193\n\n- 优化详情页选集布局，按钮会自适应铺满可用宽度，减少右侧空白。\n- 旧版 WebView 保留兼容布局；Android、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-22T00:15:33.567769+00:00"
 }
