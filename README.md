@@ -16,14 +16,14 @@
 
 ## 当前版本
 
-- [Android TV 最新正式版本](https://github.com/aston314/hongguo-tv-releases/releases/tag/v0.2.194)
-- [LG webOS 测试版 `.ipk`](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.194-test.27)
-- [Linux x86_64 AppImage 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.194-test.1)
-- [桌面版下载（macOS / Windows）](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.194)
+- [Android TV 最新正式版本](https://github.com/aston314/hongguo-tv-releases/releases/tag/v0.2.195)
+- [LG webOS 测试版 `.ipk`](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.195-test.27)
+- [Linux x86_64 AppImage 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.195-test.1)
+- [桌面版下载（macOS / Windows）](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.195)
 
 Android TV 和 webOS 的“找剧”支持收藏手机扫码页。手机与电视在同一局域网时，可以重复发送剧名。
 
-本版新增 AI 搜剧独立输入弹窗和新剧预约官方榜；修复历史与收藏独立同步，过滤官方已删除记录和异常剧集 ID；同时统一空记录页面样式并优化更新提醒页。
+本版修复已登录用户使用 AI 搜剧时请求被拒绝的问题，并统一 AI 搜剧弹窗与应用默认弹窗的样式。
 
 默认播放规则会自动更新，也可在“设置 → 播放保障”手动检查，无需重启应用。保留原有可选 JS 修复与原生兜底；繁体界面新增剧名、简介的本地转换。
 
@@ -33,9 +33,9 @@ Android TV 和 webOS 的“找剧”支持收藏手机扫码页。手机与电�
 
 | 版本 | 下载文件 | 播放方式 |
 | --- | --- | --- |
-| 标准版 | `hongguo-tv-0.2.194.apk` | 默认 HTML5 播放，可在设置中选择原生播放器优先 |
-| MPV 版 | `hongguo-tv-mpv-0.2.194.apk` | MPV 自动解码，可手动选择软件解码 |
-| Android 5 兼容版 | `hongguo-tv-android5-0.2.194.apk` | 默认 HTML5 播放，可在设置中选择原生播放器优先 |
+| 标准版 | `hongguo-tv-0.2.195.apk` | 默认 HTML5 播放，可在设置中选择原生播放器优先 |
+| MPV 版 | `hongguo-tv-mpv-0.2.195.apk` | MPV 自动解码，可手动选择软件解码 |
+| Android 5 兼容版 | `hongguo-tv-android5-0.2.195.apk` | 默认 HTML5 播放，可在设置中选择原生播放器优先 |
 
 三个 APK 支持同一组 Android ABI，使用独立包名，可以同时安装，但账号、历史和设置分别保存。
 
@@ -43,15 +43,15 @@ Android 5 兼容版适用 Android 5.0/5.1，沿用标准版播放方式。已安
 
 ## 桌面版
 
-[桌面版 0.2.194](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.194) 提供 macOS 通用 ZIP 和 Windows x64 ZIP，并支持小窗播放，横竖屏自动适配，拖动缩放保持视频比例。本版修复历史与收藏独立同步，避免已删除的历史记录被重新生成；同时优化详情页选集布局，按钮自适应铺满可用宽度，减少右侧空白。macOS 需要 11 或更高版本；Windows 需要 Microsoft Edge WebView2 Runtime，默认播放 HEVC 依赖系统 HEVC Video Extensions；如仍无法播放，可在“设置 → 播放解码”选择“CPU 软解（WASM）”，下次播放或切集生效。软解支持 HEVC/H.264，不支持 ByteVC2，流畅度取决于 CPU，倍速暂时会改变音调。
+[桌面版 0.2.195](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.195) 提供 macOS 通用 ZIP 和 Windows x64 ZIP，并支持小窗播放，横竖屏自动适配，拖动缩放保持视频比例。本版修复已登录用户使用 AI 搜剧时请求被拒绝的问题，并统一 AI 搜剧弹窗样式。macOS 需要 11 或更高版本；Windows 需要 Microsoft Edge WebView2 Runtime，默认播放 HEVC 依赖系统 HEVC Video Extensions；如仍无法播放，可在“设置 → 播放解码”选择“CPU 软解（WASM）”，下次播放或切集生效。软解支持 HEVC/H.264，不支持 ByteVC2，流畅度取决于 CPU，倍速暂时会改变音调。
 
 ## webOS
 
-[webOS 0.2.194 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.194-test.27) 需要 LG Developer Mode 和 webOS 开发工具安装。它是同一应用版本的独立测试构建，使用现有 HTML5 播放流程，属于测试版渠道。
+[webOS 0.2.195 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.195-test.27) 需要 LG Developer Mode 和 webOS 开发工具安装。它是同一应用版本的独立测试构建，使用现有 HTML5 播放流程，属于测试版渠道。
 
 ## Linux
 
-[Linux x86_64 AppImage 0.2.194 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.194-test.1) 依赖系统 WebKitGTK、GTK 3、GStreamer 及 HEVC/AAC 解码插件。下载后为文件增加执行权限，再运行 AppImage。
+[Linux x86_64 AppImage 0.2.195 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.195-test.1) 依赖系统 WebKitGTK、GTK 3、GStreamer 及 HEVC/AAC 解码插件。下载后为文件增加执行权限，再运行 AppImage。
 
 ## 更新与反馈
 
