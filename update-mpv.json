@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 142,
-  "version_name": "0.2.192",
+  "version_code": 143,
+  "version_name": "0.2.193",
   "min_sdk": 23,
-  "size": 49324891,
-  "sha256": "f40659383a64b91432942db16649f529e9d053900e33c69f80b5e7aee9f6ef8d",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.192/hongguo-tv-mpv-0.2.192.apk",
-  "release_notes": "# 红果短剧 v0.2.192\n\n- 普通内容页移除顶部空白区域并将页面内容上移；推荐页和播放器页保留各自的顶部信息。\n- Android、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-20T08:34:43.511906+00:00"
+  "size": 49327285,
+  "sha256": "87f5882d24691200ee25088415a8056a8073cb006759597fa11b4020fffb3ea9",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.193/hongguo-tv-mpv-0.2.193.apk",
+  "release_notes": "# 红果短剧 v0.2.193\n\n- 优化详情页选集布局，按钮会自适应铺满可用宽度，减少右侧空白。\n- 旧版 WebView 保留兼容布局；Android、macOS、Windows、Linux 和 webOS 同步更新。",
+  "published_at": "2026-12-22T00:15:33.157935+00:00"
 }
