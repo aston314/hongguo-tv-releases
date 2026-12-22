@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.192",
-  "version_code": 127,
-  "release_notes": "# 红果短剧桌面版 0.2.192（macOS / Windows）\n\n- 普通内容页移除空白顶部栏，页面内容上移；推荐页和播放器页保留各自的顶部信息。",
+  "version_name": "0.2.193",
+  "version_code": 128,
+  "release_notes": "# 红果短剧桌面版 0.2.193（macOS / Windows）\n\n- 优化详情页选集布局，按钮自适应铺满可用宽度，减少右侧空白。\n- 保留旧版 WebView 的兼容布局。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.192-macos-universal.zip",
-      "size": 26247762,
-      "sha256": "b698dd23f499ec22ccff4c75443565088c8527403db0feb29927d4a82e63c677",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.192/hongguo-desktop-0.2.192-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.193-macos-universal.zip",
+      "size": 26249280,
+      "sha256": "5c3f8f0e30cb99b675307a5cb0e6be65296056650c6433e3b8250b0ecb0b04a6",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.193/hongguo-desktop-0.2.193-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.192-windows-x64.zip",
-      "size": 32776648,
-      "sha256": "a37042ba000a85ae710affa8a2c8cdaa9944059f1d1d8f54c2aa47dd56408d1d",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.192/hongguo-desktop-0.2.192-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.193-windows-x64.zip",
+      "size": 32777844,
+      "sha256": "462745c5f416d01fec5bb80f406792dceedbc6e792b715db0c575b4a93af9851",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.193/hongguo-desktop-0.2.193-windows-x64.zip"
     }
   }
 }
