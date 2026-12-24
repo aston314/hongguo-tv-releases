@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.196",
-  "release_tag": "webos-v0.2.196-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.196-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.196\n\n- 与统一主线同步版本号，继续使用现有 webOS 账号同步与 HTML5 播放流程。\n- 本次 Android 和桌面版的 Go 核心同步修复不包含 webOS 独立服务的移植。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
-  "artifact_name": "hongguo-webos-0.2.196-test.27.ipk",
-  "artifact_size": 2765526,
-  "artifact_sha256": "ca08d068dea0aa26ff174a3b559c7aefc6a7d209842c9186cc0d9148d483d024"
+  "version_name": "0.2.197",
+  "release_tag": "webos-v0.2.197-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.197-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.197\n\n- 改进设置页和账号页的遥控器焦点滚动，减少操作时的页面跳动。\n- 统一文字操作按钮圆角，并收窄仅显示图标时的侧栏与顶部标识。\n- 继续使用现有 webOS 账号同步与 HTML5 播放流程；Android 和桌面版的 Go 核心同步改动不包含 webOS 独立服务的移植。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.197-test.27.ipk",
+  "artifact_size": 2766334,
+  "artifact_sha256": "9b4bf83df550c3900093cc6097f3c04f01e855f7ddd7926cd665ede447a003a3"
 }
