@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.195",
-  "version_code": 130,
-  "release_notes": "# 红果短剧桌面版 0.2.195（macOS / Windows）\n\n- 修复已登录用户使用 AI 搜剧时请求被拒绝的问题：请求不再携带账号登录凭据，同时保留设备身份签名。\n- AI 搜剧输入弹窗的边框、底色和圆角统一为应用默认弹窗样式。",
+  "version_name": "0.2.196",
+  "version_code": 131,
+  "release_notes": "# 红果短剧桌面版 0.2.196（macOS / Windows）\n\n- 修复收藏列表在进入播放前缺少封面、标题或集数等资料的问题，并保留已保存的完整资料。\n- 修复后台同步收到空历史列表时，误清除本地观看记录的问题。\n- 改进云端剧集 ID 的兼容处理，继续过滤异常 ID 和明确删除的记录。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.195-macos-universal.zip",
-      "size": 26298153,
-      "sha256": "3c1202bc2a674d094c47153ce1388156c521ac5416ab805f438e03331e9d5178",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.195/hongguo-desktop-0.2.195-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.196-macos-universal.zip",
+      "size": 26304599,
+      "sha256": "6a32816f7f59ff2108bd499331ecf7b627d65836b5de51fec8255d64a09eb833",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.196/hongguo-desktop-0.2.196-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.195-windows-x64.zip",
-      "size": 32804681,
-      "sha256": "75bb8a45f62a4cd00a1668f187ceb94ad3b9c9475899359c4cc7a16408458ca9",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.195/hongguo-desktop-0.2.195-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.196-windows-x64.zip",
+      "size": 32808300,
+      "sha256": "93ce1ec2d214404f8f32db8c8c72a88941e205dd1be6fc57b167aac687973b5a",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.196/hongguo-desktop-0.2.196-windows-x64.zip"
     }
   }
 }
