@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.197",
-  "version_code": 132,
-  "release_notes": "# 红果短剧桌面版 0.2.197（macOS / Windows）\n\n- 修复设置页和账号页使用遥控器操作时，部分内容难以滚动查看、已可见按钮仍使页面跳动的问题。\n- 改进 Android 和桌面版的手动账号同步反馈，显示请求、等待与同步状态，避免重复提交并保留按钮焦点。\n- 统一设置及各页面文字操作按钮的圆角，聚焦前后保持一致。\n- 优化仅显示图标时的侧栏宽度与顶部标识大小，为内容区留出更多空间。",
+  "version_name": "0.2.198",
+  "version_code": 133,
+  "release_notes": "# 红果短剧桌面版 0.2.198（macOS / Windows）\n\n- 修复“我的”可能显示登录默认名称的问题，后台补全红果账号昵称与头像。\n- 保存已获取的昵称与头像，重启后恢复；资料接口暂不可用时继续显示已有资料。\n- 精简账号页云同步卡片的说明文字，并清理对应的遥控器焦点停留位置。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.197-macos-universal.zip",
-      "size": 26307638,
-      "sha256": "f14e40ee42a423ea7534e2fe8dace52eac3d5103a8cfb06b1468bc70442ddfc0",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.197/hongguo-desktop-0.2.197-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.198-macos-universal.zip",
+      "size": 26314802,
+      "sha256": "40aa9ccabdc85f246d3f0a37ddc6837e548ec8e6b00036f4c66682f7d1db2ab4",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.198/hongguo-desktop-0.2.198-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.197-windows-x64.zip",
-      "size": 32807635,
-      "sha256": "dfb0b927bfce829b38e791476e320abfa2fa91d46cf3d7ff04902a8e2092d2ee",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.197/hongguo-desktop-0.2.197-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.198-windows-x64.zip",
+      "size": 32813204,
+      "sha256": "25f902dda3b5e43f92abc4de99aff3d798c6e0df6ca31f23f106060f23a1c795",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.198/hongguo-desktop-0.2.198-windows-x64.zip"
     }
   }
 }
