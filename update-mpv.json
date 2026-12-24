@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 145,
-  "version_name": "0.2.195",
+  "version_code": 146,
+  "version_name": "0.2.196",
   "min_sdk": 23,
-  "size": 49393829,
-  "sha256": "9060d5f4153015e6f0215420b6614ab8231632b032732a7e7d81d8bb234e1c9d",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.195/hongguo-tv-mpv-0.2.195.apk",
-  "release_notes": "# 红果短剧 v0.2.195\n\n- 修复已登录用户使用 AI 搜剧时请求被拒绝的问题：请求不再携带账号登录凭据，同时保留设备身份签名。\n- AI 搜剧输入弹窗的边框、底色和圆角统一为应用默认弹窗样式。\n- Android TV、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-22T15:50:37.629207+00:00"
+  "size": 49404504,
+  "sha256": "35f801fb34d6f7a6b9cb1ea995fc27f2b4f3bacee378075755fa8e5a019ca5e6",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.196/hongguo-tv-mpv-0.2.196.apk",
+  "release_notes": "# 红果短剧 v0.2.196\n\n- 修复收藏列表在进入播放前缺少封面、标题或集数等资料的问题，并保留已保存的完整资料。\n- 修复后台同步收到空历史列表时，误清除本地观看记录的问题。\n- 改进云端剧集 ID 的兼容处理，继续过滤异常 ID 和明确删除的记录。\n- Android TV、macOS、Windows 和 Linux 使用以上同步修复；webOS 同步发布对应版本。",
+  "published_at": "2026-12-24T04:50:41.992562+00:00"
 }
