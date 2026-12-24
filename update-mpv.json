@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 146,
-  "version_name": "0.2.196",
+  "version_code": 147,
+  "version_name": "0.2.197",
   "min_sdk": 23,
-  "size": 49404504,
-  "sha256": "35f801fb34d6f7a6b9cb1ea995fc27f2b4f3bacee378075755fa8e5a019ca5e6",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.196/hongguo-tv-mpv-0.2.196.apk",
-  "release_notes": "# 红果短剧 v0.2.196\n\n- 修复收藏列表在进入播放前缺少封面、标题或集数等资料的问题，并保留已保存的完整资料。\n- 修复后台同步收到空历史列表时，误清除本地观看记录的问题。\n- 改进云端剧集 ID 的兼容处理，继续过滤异常 ID 和明确删除的记录。\n- Android TV、macOS、Windows 和 Linux 使用以上同步修复；webOS 同步发布对应版本。",
-  "published_at": "2026-12-24T04:50:41.992562+00:00"
+  "size": 49407687,
+  "sha256": "2759ec61f7e2f3e6f28c9bb2b7dc29a4929975b80ed097c5dfbf8b8bd45517ed",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.197/hongguo-tv-mpv-0.2.197.apk",
+  "release_notes": "# 红果短剧 v0.2.197\n\n- 修复设置页和账号页使用遥控器操作时，部分内容难以滚动查看、已可见按钮仍使页面跳动的问题。\n- 改进 Android 和桌面版的手动账号同步反馈，显示请求、等待与同步状态，避免重复提交并保留按钮焦点。\n- 统一设置及各页面文字操作按钮的圆角，聚焦前后保持一致。\n- 优化仅显示图标时的侧栏宽度与顶部标识大小，为内容区留出更多空间。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
+  "published_at": "2026-12-24T08:52:09.289685+00:00"
 }
