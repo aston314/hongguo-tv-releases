@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 194,
-  "version_name": "0.2.195",
+  "version_code": 195,
+  "version_name": "0.2.196",
   "min_sdk": 21,
-  "size": 31433383,
-  "sha256": "1ce4bec2de077a46cf7cdc4162f0c668e8da2b9ec22bc38ba4ace9bb1d7b1151",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.195/hongguo-tv-android5-0.2.195.apk",
-  "release_notes": "# 红果短剧 v0.2.195\n\n- 修复已登录用户使用 AI 搜剧时请求被拒绝的问题：请求不再携带账号登录凭据，同时保留设备身份签名。\n- AI 搜剧输入弹窗的边框、底色和圆角统一为应用默认弹窗样式。\n- Android TV、macOS、Windows、Linux 和 webOS 同步更新。",
-  "published_at": "2026-12-22T15:50:38.076114+00:00"
+  "size": 31443688,
+  "sha256": "2d2720d98460884b47b201aa206eff3d723775c269dfeaa2ee7afbe12ddc18eb",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.196/hongguo-tv-android5-0.2.196.apk",
+  "release_notes": "# 红果短剧 v0.2.196\n\n- 修复收藏列表在进入播放前缺少封面、标题或集数等资料的问题，并保留已保存的完整资料。\n- 修复后台同步收到空历史列表时，误清除本地观看记录的问题。\n- 改进云端剧集 ID 的兼容处理，继续过滤异常 ID 和明确删除的记录。\n- Android TV、macOS、Windows 和 Linux 使用以上同步修复；webOS 同步发布对应版本。",
+  "published_at": "2026-12-24T04:50:42.531692+00:00"
 }
