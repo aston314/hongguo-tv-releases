@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 147,
-  "version_name": "0.2.197",
+  "version_code": 148,
+  "version_name": "0.2.198",
   "min_sdk": 23,
-  "size": 49407687,
-  "sha256": "2759ec61f7e2f3e6f28c9bb2b7dc29a4929975b80ed097c5dfbf8b8bd45517ed",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.197/hongguo-tv-mpv-0.2.197.apk",
-  "release_notes": "# 红果短剧 v0.2.197\n\n- 修复设置页和账号页使用遥控器操作时，部分内容难以滚动查看、已可见按钮仍使页面跳动的问题。\n- 改进 Android 和桌面版的手动账号同步反馈，显示请求、等待与同步状态，避免重复提交并保留按钮焦点。\n- 统一设置及各页面文字操作按钮的圆角，聚焦前后保持一致。\n- 优化仅显示图标时的侧栏宽度与顶部标识大小，为内容区留出更多空间。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
-  "published_at": "2026-12-24T08:52:09.289685+00:00"
+  "size": 49427604,
+  "sha256": "ae5a488fb77ed14d944aeeda802f295e7f1f7d91fa3b3efb856ba0ae07f3bb02",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.198/hongguo-tv-mpv-0.2.198.apk",
+  "release_notes": "# 红果短剧 v0.2.198\n\n- 修复“我的”可能显示登录默认名称的问题，后台补全红果账号昵称与头像。\n- 保存已获取的昵称与头像，重启后恢复；资料接口暂不可用时继续显示已有资料。\n- 精简账号页云同步卡片的说明文字，并清理对应的遥控器焦点停留位置。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
+  "published_at": "2026-12-24T15:58:00.586408+00:00"
 }
