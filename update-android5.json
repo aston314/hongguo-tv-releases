@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 202,
-  "version_name": "0.2.203",
+  "version_code": 203,
+  "version_name": "0.2.204",
   "min_sdk": 21,
-  "size": 31503231,
-  "sha256": "309377064a51ede9ee9b00407c04746ac6456fcafe04aa08d98ad9a1b4ed2cf4",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.203/hongguo-tv-android5-0.2.203.apk",
-  "release_notes": "# 红果短剧 v0.2.203\n\n- 自动检查应用新版本：启动、恢复前台及持续使用时按小时节流；播放中不打扰，每版本提醒去重，设置显示独立更新角标，不自动下载安装。\n- 追更入口默认优先展示未读更新提醒，无未读时进入预约；从播放或详情返回保留原标签与焦点。\n- 排行榜及上新日历的已上线剧整行可直接播放，移除重复播放按钮，保留演员作品、详情和预约操作。\n- 更新提醒列表紧凑化，保留剧名、海报、更新事件和时间；上新日历及新剧预约榜采用紧凑行，修正预约榜无排名字段时的编号。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本；Linux 不提供应用内更新。",
-  "published_at": "2026-12-25T18:49:54.110849+00:00"
+  "size": 31515137,
+  "sha256": "7da6b27f19846ebd007d49c3beaf309c2b22a1e802ce4fe9665cc56377c5c1bc",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.204/hongguo-tv-android5-0.2.204.apk",
+  "release_notes": "# 红果短剧 v0.2.204\n\n- 修复 Android 和 Go 桌面核心观看进度上传成功后过早清除待同步记录的问题（#377）：必须经云端历史读回确认后才标记完成。\n- 云端尚未确认时保留本机进度并限频重试；我的页面显示「云端待确认」状态。\n- 删除观看历史继续只影响本机，不删除官方账号云端历史。\n- Android 标准版、MPV 版、Android 5 兼容版继续提供 ARM64、ARMv7 和 x86_64 通用安装包。\n- macOS、Windows、Linux 同步发布；webOS 独立测试服务仅同步版本号。",
+  "published_at": "2026-12-25T20:16:49.028237+00:00"
 }
