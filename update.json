@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "standard",
   "package_name": "rocks.aston.hongguotv",
-  "version_code": 199,
-  "version_name": "0.2.200",
+  "version_code": 200,
+  "version_name": "0.2.201",
   "min_sdk": 23,
-  "size": 31485721,
-  "sha256": "663b66ab13829b3f8c74ffbcde59fe48fff946505da8b592558ad5084cecee22",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.200/hongguo-tv-0.2.200.apk",
-  "release_notes": "# 红果短剧 v0.2.200\n\n- 修复设置页遥控器焦点移至首尾时，顶部标题和底部状态说明可能无法完整显示的问题。\n- 桌面与 TV 的设置页统一为左侧分类、右侧紧凑设置项；保留桌面鼠标、滚轮、键盘及平台专属选项。\n- 优化设置页说明文字与操作按钮的间距，避免“检查更新”等按钮聚焦时紧贴状态文字。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
-  "published_at": "2026-12-25T02:49:03.773648+00:00"
+  "size": 31489381,
+  "sha256": "e8fac892374a38eac5a84500d7cd5ed32a2661dad7270e74ca0d84e42c1c882b",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.201/hongguo-tv-0.2.201.apk",
+  "release_notes": "# 红果短剧 v0.2.201\n\n- 优化 Android TV 各页面操作按钮、筛选项、设置和选集等文字的垂直居中，保持按钮尺寸和焦点样式。\n- 新剧导航图标改为影视场记板与播放三角，减少与消息图标的混淆；各平台同步。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
+  "published_at": "2026-12-25T03:26:17.285633+00:00"
 }
