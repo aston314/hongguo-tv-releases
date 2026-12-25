@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.204",
-  "release_tag": "webos-v0.2.204-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.204-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.204\n\n- 与统一版本号同步发布测试包；沿用独立 webOS 服务与 HTML5 播放流程。\n- 本次 Android / Go 桌面核心的观看进度同步修复不涉及 webOS 独立服务。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
-  "artifact_name": "hongguo-webos-0.2.204-test.27.ipk",
-  "artifact_size": 2774740,
-  "artifact_sha256": "90e0944ab46da8ffde2b4a323dfaafd06cf681c60b9f58c8e6fffcf487fe561e"
+  "version_name": "0.2.205",
+  "release_tag": "webos-v0.2.205-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.205-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.205\n\n- 恢复 TV 排行榜页面内筛选，直接选择立即生效。\n- 精简排行榜重复按钮，统一列表普通卡片细描边与焦点白框，增加首行和相邻行的焦点安全间距。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.205-test.27.ipk",
+  "artifact_size": 2774582,
+  "artifact_sha256": "8df1ec2ae9e8ec59c4a02f97fbca5c1ba53b1bd8a758cdb6fbea1c2b51b6ad71"
 }
