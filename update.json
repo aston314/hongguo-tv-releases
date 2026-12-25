@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "standard",
   "package_name": "rocks.aston.hongguotv",
-  "version_code": 197,
-  "version_name": "0.2.198",
+  "version_code": 198,
+  "version_name": "0.2.199",
   "min_sdk": 23,
-  "size": 31462833,
-  "sha256": "4e17a4547fa8efb1c4823fe97645105d2474886fac9469e6fdcf3ab2bb9d133d",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.198/hongguo-tv-0.2.198.apk",
-  "release_notes": "# 红果短剧 v0.2.198\n\n- 修复“我的”可能显示登录默认名称的问题，后台补全红果账号昵称与头像。\n- 保存已获取的昵称与头像，重启后恢复；资料接口暂不可用时继续显示已有资料。\n- 精简账号页云同步卡片的说明文字，并清理对应的遥控器焦点停留位置。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
-  "published_at": "2026-12-24T15:57:59.977530+00:00"
+  "size": 31482810,
+  "sha256": "78ce8e8680e1de7f9756940f5482c5f8ffef02281597e0ce1ecea967594153a4",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.199/hongguo-tv-0.2.199.apk",
+  "release_notes": "# 红果短剧 v0.2.199\n\n- 优化剧集卡片标题、信息和观看进度的可读性，精简播放结束推荐区的重复标题。\n- 将榜单筛选整合到统一入口，选集新增每 20 集的范围切换和定位当前集入口。\n- 设置页按功能分组，减少遥控器操作时的滚动与查找。\n- 追更更新提醒取消冗余的“详情”按钮，整行可直接操作；观看历史筛选与收藏页统一样式。\n- 为各页面主要文字操作按钮添加统一的 SVG 图标（设置页保留现有样式）。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
+  "published_at": "2026-12-25T01:37:06.655529+00:00"
 }
