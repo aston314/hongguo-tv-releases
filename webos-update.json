@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.200",
-  "release_tag": "webos-v0.2.200-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.200-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.200\n\n- 修复设置页遥控器焦点移至首尾时，顶部标题和底部状态说明可能无法完整显示的问题。\n- 桌面与 TV 的设置页统一为左侧分类、右侧紧凑设置项；保留桌面鼠标、滚轮、键盘及平台专属选项。\n- 优化设置页说明文字与操作按钮的间距，避免“检查更新”等按钮聚焦时紧贴状态文字。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
-  "artifact_name": "hongguo-webos-0.2.200-test.27.ipk",
-  "artifact_size": 2772420,
-  "artifact_sha256": "fd1ce324a772eb5b04cf5701ea663164c882b4c6651e6bbe2492c59ea5ae221c"
+  "version_name": "0.2.201",
+  "release_tag": "webos-v0.2.201-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.201-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.201\n\n- 新剧导航图标改为影视场记板与播放三角，减少与消息图标的混淆。\n- 与统一主线同步版本；保留桌面及 webOS 原有按钮文字排版。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.201-test.27.ipk",
+  "artifact_size": 2773194,
+  "artifact_sha256": "fccdce71ccc616b02720a7f2b101ab02580774f90857a0a30bd6731852e90a56"
 }
