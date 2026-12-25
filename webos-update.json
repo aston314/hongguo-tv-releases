@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.201",
-  "release_tag": "webos-v0.2.201-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.201-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.201\n\n- 新剧导航图标改为影视场记板与播放三角，减少与消息图标的混淆。\n- 与统一主线同步版本；保留桌面及 webOS 原有按钮文字排版。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
-  "artifact_name": "hongguo-webos-0.2.201-test.27.ipk",
-  "artifact_size": 2773194,
-  "artifact_sha256": "fccdce71ccc616b02720a7f2b101ab02580774f90857a0a30bd6731852e90a56"
+  "version_name": "0.2.202",
+  "release_tag": "webos-v0.2.202-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.202-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.202\n\n- 调整追更页标签顺序为“更新提醒、预约、追更”，保留默认选中的追更标签。\n- 统一常规页面标签、筛选按钮的尺寸和选中样式，区分遥控器焦点与选中状态；保留紧凑筛选布局及各平台文字排版。\n- 本版仍为测试渠道，需在目标电视上进行安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.202-test.27.ipk",
+  "artifact_size": 2773440,
+  "artifact_sha256": "5c32966a0a945c06e903948eee5f8cf9e36866f5cd8174e9e61345d9a9ea6af5"
 }
