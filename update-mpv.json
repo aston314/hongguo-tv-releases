@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 152,
-  "version_name": "0.2.202",
+  "version_code": 153,
+  "version_name": "0.2.203",
   "min_sdk": 23,
-  "size": 49454461,
-  "sha256": "e564d38f17da84308d9a3e734056a356faa47b71a1ce3cba618107311b2aea10",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.202/hongguo-tv-mpv-0.2.202.apk",
-  "release_notes": "# 红果短剧 v0.2.202\n\n- 调整追更页标签顺序为“更新提醒、预约、追更”，保留默认选中的追更标签。\n- 统一常规页面标签、筛选按钮的尺寸和选中样式，区分遥控器焦点与选中状态；保留紧凑筛选布局及各平台文字排版。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
-  "published_at": "2026-12-25T08:16:27.722072+00:00"
+  "size": 49462686,
+  "sha256": "445d22cd5f39ed9e9d7384095548fc3058c08015d64adb26f927b6588ef6e7d8",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.203/hongguo-tv-mpv-0.2.203.apk",
+  "release_notes": "# 红果短剧 v0.2.203\n\n- 自动检查应用新版本：启动、恢复前台及持续使用时按小时节流；播放中不打扰，每版本提醒去重，设置显示独立更新角标，不自动下载安装。\n- 追更入口默认优先展示未读更新提醒，无未读时进入预约；从播放或详情返回保留原标签与焦点。\n- 排行榜及上新日历的已上线剧整行可直接播放，移除重复播放按钮，保留演员作品、详情和预约操作。\n- 更新提醒列表紧凑化，保留剧名、海报、更新事件和时间；上新日历及新剧预约榜采用紧凑行，修正预约榜无排名字段时的编号。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本；Linux 不提供应用内更新。",
+  "published_at": "2026-12-25T18:49:53.764080+00:00"
 }
