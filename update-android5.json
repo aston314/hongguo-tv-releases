@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 198,
-  "version_name": "0.2.199",
+  "version_code": 199,
+  "version_name": "0.2.200",
   "min_sdk": 21,
-  "size": 31488061,
-  "sha256": "e05a6a4de2e46b44ed97efa2d997db10fd0b2a4f0cfb724379a399629ddcd82d",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.199/hongguo-tv-android5-0.2.199.apk",
-  "release_notes": "# 红果短剧 v0.2.199\n\n- 优化剧集卡片标题、信息和观看进度的可读性，精简播放结束推荐区的重复标题。\n- 将榜单筛选整合到统一入口，选集新增每 20 集的范围切换和定位当前集入口。\n- 设置页按功能分组，减少遥控器操作时的滚动与查找。\n- 追更更新提醒取消冗余的“详情”按钮，整行可直接操作；观看历史筛选与收藏页统一样式。\n- 为各页面主要文字操作按钮添加统一的 SVG 图标（设置页保留现有样式）。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
-  "published_at": "2026-12-25T01:37:07.742976+00:00"
+  "size": 31490920,
+  "sha256": "e8131a08d964a6c25c7509da33c0f72f809e84cf038eb0220eb70986f14994ab",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.200/hongguo-tv-android5-0.2.200.apk",
+  "release_notes": "# 红果短剧 v0.2.200\n\n- 修复设置页遥控器焦点移至首尾时，顶部标题和底部状态说明可能无法完整显示的问题。\n- 桌面与 TV 的设置页统一为左侧分类、右侧紧凑设置项；保留桌面鼠标、滚轮、键盘及平台专属选项。\n- 优化设置页说明文字与操作按钮的间距，避免“检查更新”等按钮聚焦时紧贴状态文字。\n- Android TV、macOS、Windows、Linux 和 webOS 同步发布对应版本。",
+  "published_at": "2026-12-25T02:49:04.802311+00:00"
 }
