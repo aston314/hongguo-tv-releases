@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 154,
-  "version_name": "0.2.204",
+  "version_code": 155,
+  "version_name": "0.2.205",
   "min_sdk": 23,
-  "size": 49475410,
-  "sha256": "484bd16a9da1e55c8ebd6c39e200c7488da36c36ef762bd5acd5ee58a9d41c95",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.204/hongguo-tv-mpv-0.2.204.apk",
-  "release_notes": "# 红果短剧 v0.2.204\n\n- 修复 Android 和 Go 桌面核心观看进度上传成功后过早清除待同步记录的问题（#377）：必须经云端历史读回确认后才标记完成。\n- 云端尚未确认时保留本机进度并限频重试；我的页面显示「云端待确认」状态。\n- 删除观看历史继续只影响本机，不删除官方账号云端历史。\n- Android 标准版、MPV 版、Android 5 兼容版继续提供 ARM64、ARMv7 和 x86_64 通用安装包。\n- macOS、Windows、Linux 同步发布；webOS 独立测试服务仅同步版本号。",
-  "published_at": "2026-12-25T20:16:48.479467+00:00"
+  "size": 49474923,
+  "sha256": "7b8fb618a1c60900d3cfc5f5690ce7aef89c7994b5a339f70c8b898afda268b1",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.205/hongguo-tv-mpv-0.2.205.apk",
+  "release_notes": "# 红果短剧 v0.2.205\n\n- TV 排行榜恢复页面内筛选与原展开/收起操作，选择后立即生效，不再使用弹窗。\n- 排行榜整行直接操作，精简「详情」「查看作品」重复按钮；保留播放过程中的选集详情，演员行可直接打开作品列表，待上线剧集仍可进入详情。\n- TV 排行榜列表紧凑化，首行与上方筛选区域、相邻行均预留焦点安全间距。\n- 排行榜、上新日历、预约及已读更新提醒统一淡灰色细描边，保留白色焦点框和未读粉色提示。\n- macOS、Windows、Linux 同步精简榜单操作；保留原桌面筛选方式和列表密度。webOS 随 TV 共享界面更新，仍为测试渠道。\n- 三种 Android 通用 APK 保留 ARM64、ARMv7 和 x86_64。",
+  "published_at": "2026-12-25T21:20:03.581653+00:00"
 }
