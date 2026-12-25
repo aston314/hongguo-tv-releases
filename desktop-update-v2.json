@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.201",
-  "version_code": 136,
-  "release_notes": "# 红果短剧桌面版 0.2.201（macOS / Windows）\n\n- 新剧导航图标改为影视场记板与播放三角，减少与消息图标的混淆。\n- 与统一主线同步版本；保留桌面及 webOS 原有按钮文字排版。",
+  "version_name": "0.2.202",
+  "version_code": 137,
+  "release_notes": "# 红果短剧桌面版 0.2.202（macOS / Windows）\n\n- 调整追更页标签顺序为“更新提醒、预约、追更”，保留默认选中的追更标签。\n- 统一常规页面标签、筛选按钮的尺寸和选中样式，区分遥控器焦点与选中状态；保留紧凑筛选布局及各平台文字排版。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.201-macos-universal.zip",
-      "size": 26344961,
-      "sha256": "bafe42438db9fc2be9aa0b538a7d900ef77cb2928e532ae274b189287af1973a",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.201/hongguo-desktop-0.2.201-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.202-macos-universal.zip",
+      "size": 26345149,
+      "sha256": "a896520745c1303a67ca3b5d903aa964b4ce26746e6a3314ad93c93bad7ab0e8",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.202/hongguo-desktop-0.2.202-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.201-windows-x64.zip",
-      "size": 32826684,
-      "sha256": "1e7571e531a1915635138746794e88289ab01511300a07e6e517f2f0009c815d",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.201/hongguo-desktop-0.2.201-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.202-windows-x64.zip",
+      "size": 32831828,
+      "sha256": "09fddeae625a1af2000e1064d704cabd990f51f4db789bd910837f6b81c370d2",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.202/hongguo-desktop-0.2.202-windows-x64.zip"
     }
   }
 }
