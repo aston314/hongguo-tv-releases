@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.199",
-  "version_code": 134,
-  "release_notes": "# 红果短剧桌面版 0.2.199（macOS / Windows）\n\n- 优化剧集卡片标题、信息和观看进度的可读性，精简播放结束推荐区的重复标题。\n- 将榜单筛选整合到统一入口，选集新增每 20 集的范围切换和定位当前集入口。\n- 设置页按功能分组，减少遥控器操作时的滚动与查找。\n- 追更更新提醒取消冗余的“详情”按钮，整行可直接操作；观看历史筛选与收藏页统一样式。\n- 为各页面主要文字操作按钮添加统一的 SVG 图标（设置页保留现有样式）。",
+  "version_name": "0.2.200",
+  "version_code": 135,
+  "release_notes": "# 红果短剧桌面版 0.2.200（macOS / Windows）\n\n- 修复设置页遥控器焦点移至首尾时，顶部标题和底部状态说明可能无法完整显示的问题。\n- 桌面与 TV 的设置页统一为左侧分类、右侧紧凑设置项；保留桌面鼠标、滚轮、键盘及平台专属选项。\n- 优化设置页说明文字与操作按钮的间距，避免“检查更新”等按钮聚焦时紧贴状态文字。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.199-macos-universal.zip",
-      "size": 26342496,
-      "sha256": "1ddb790d23cb426177d156fae5bee984c11651f0a4b7d8b5ce8a6fd24e057f5d",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.199/hongguo-desktop-0.2.199-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.200-macos-universal.zip",
+      "size": 26343708,
+      "sha256": "6f7d6e62046f274eea0ea7116ad130fe5dac89c8d7b82bf9eb1cae47719a42cf",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.200/hongguo-desktop-0.2.200-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.199-windows-x64.zip",
-      "size": 32824629,
-      "sha256": "a1f47b35e017078ea93704cc924e8ebdcd50faf185d09094f796b038eed1c6e1",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.199/hongguo-desktop-0.2.199-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.200-windows-x64.zip",
+      "size": 32824112,
+      "sha256": "5720d1d304d3ad4627b97613afed349eacc9ad1b27f8a1f1af19e68e80f032e1",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.200/hongguo-desktop-0.2.200-windows-x64.zip"
     }
   }
 }
