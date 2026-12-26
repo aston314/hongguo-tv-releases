@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.205",
-  "version_code": 140,
-  "release_notes": "# 红果短剧桌面版 0.2.205（macOS / Windows）\n\n- 排行榜移除重复「详情」和「查看作品」按钮，剧集整行进入播放，演员整行进入作品列表；待上线剧集仍可进入详情。\n- 保留播放中的选集详情、桌面原有筛选操作及列表密度。",
+  "version_name": "0.2.206",
+  "version_code": 141,
+  "release_notes": "# 红果短剧桌面版 0.2.206（macOS / Windows）\n\n- #387：现有搜索增加可预约新剧匹配结果，预约榜整行直接预约。\n- #385：预约提交后以云端列表确认状态，支持核对和榜单错误重试。\n- #388：优化长期播放的缓存和解密缓冲占用，增加资源诊断；尚需真实设备长期复测。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.205-macos-universal.zip",
-      "size": 26358419,
-      "sha256": "898f6e67e96b989a5a8724dd8b861515a0c236a81d02d38bc52c049590cb8fe7",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.205/hongguo-desktop-0.2.205-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.206-macos-universal.zip",
+      "size": 26397813,
+      "sha256": "b5951b2944233bdf509fe5964168c308364c0dc9f8424d3e9852a3c55c12cd66",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.206/hongguo-desktop-0.2.206-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.205-windows-x64.zip",
-      "size": 32838942,
-      "sha256": "c3845202a08c14693a1acdb6567251e41dd4de158a3b70429233fcf0b8b625e6",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.205/hongguo-desktop-0.2.205-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.206-windows-x64.zip",
+      "size": 32857181,
+      "sha256": "82d667925a0adbf178ca31d25bc5a12a4e9c908d87f9ab033c56ea379ade41fb",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.206/hongguo-desktop-0.2.206-windows-x64.zip"
     }
   }
 }
