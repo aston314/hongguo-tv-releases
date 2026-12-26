@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 155,
-  "version_name": "0.2.205",
+  "version_code": 156,
+  "version_name": "0.2.206",
   "min_sdk": 23,
-  "size": 49474923,
-  "sha256": "7b8fb618a1c60900d3cfc5f5690ce7aef89c7994b5a339f70c8b898afda268b1",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.205/hongguo-tv-mpv-0.2.205.apk",
-  "release_notes": "# 红果短剧 v0.2.205\n\n- TV 排行榜恢复页面内筛选与原展开/收起操作，选择后立即生效，不再使用弹窗。\n- 排行榜整行直接操作，精简「详情」「查看作品」重复按钮；保留播放过程中的选集详情，演员行可直接打开作品列表，待上线剧集仍可进入详情。\n- TV 排行榜列表紧凑化，首行与上方筛选区域、相邻行均预留焦点安全间距。\n- 排行榜、上新日历、预约及已读更新提醒统一淡灰色细描边，保留白色焦点框和未读粉色提示。\n- macOS、Windows、Linux 同步精简榜单操作；保留原桌面筛选方式和列表密度。webOS 随 TV 共享界面更新，仍为测试渠道。\n- 三种 Android 通用 APK 保留 ARM64、ARMv7 和 x86_64。",
-  "published_at": "2026-12-25T21:20:03.581653+00:00"
+  "size": 49531723,
+  "sha256": "d9fcc60607776a66a29a3efd0b2bae25d356b03dc5235da1a05004d2449cbd31",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.206/hongguo-tv-mpv-0.2.206.apk",
+  "release_notes": "# 红果短剧 v0.2.206\n\n- #387：普通关键词搜索增加预约榜匹配结果，保持已有搜索和播放；点击可预约新剧/新季整行或预约按钮即可预约，不再触发播放。\n- #385：预约提交后核对云端列表，未确认时可核对而不重复写入；预约榜加载失败显示原因并支持重试。\n- #384：电视扫码登录改用左右布局，修复低分辨率二维码显示不完整。\n- #388：限制长期连续播放的磁盘、内存缓存与解密缓冲占用，增加资源诊断。已通过模拟压力测试，尚需反馈者真机长时间复测。\n- TV 排行榜仅滚动结果区域，顶部筛选和左侧导航固定。\n- Android 标准、MPV、Android 5 兼容三种安装包保留 ARM64、ARMv7 和 x86_64。",
+  "published_at": "2026-12-26T16:57:26.411113+00:00"
 }
