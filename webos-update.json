@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.206",
-  "release_tag": "webos-v0.2.206-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.206-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.206\n\n- #387：补齐预约榜服务接口，普通搜索增加可预约新剧，整行直接预约。\n- #385：共享界面核对预约状态并改善预约榜错误重试。\n- #384：扫码登录适配低分辨率电视，排行榜只滚动结果区。\n- 保留 webOS 独立服务和 HTML5 播放流程，仍为测试渠道；需在目标电视安装与播放验收。",
-  "artifact_name": "hongguo-webos-0.2.206-test.27.ipk",
-  "artifact_size": 2783590,
-  "artifact_sha256": "d259966e00a454ca6acea53e201a9404b9164bd428cf45fec056bd014218ec98"
+  "version_name": "0.2.207",
+  "release_tag": "webos-v0.2.207-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.207-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.207\n\n- 自动清晰度优先 1080P，保留手动清晰度及安全回退；旧自动清晰度缓存隔离。\n- 保留 webOS 独立服务、HTML5 播放及 Range 安全校验。Android 专属播放器优化不改变 webOS 切集流程。\n- 仍为测试渠道，需在目标电视安装和播放验收。",
+  "artifact_name": "hongguo-webos-0.2.207-test.27.ipk",
+  "artifact_size": 2786200,
+  "artifact_sha256": "fc9f0d3939219375b6e7e208c1b6c0e694e8235043500f52d2d30cbfe8fb5dc6"
 }
