@@ -18,7 +18,7 @@
 
 - [Android TV 最新正式版本](https://github.com/aston314/hongguo-tv-releases/releases/tag/v0.2.207)
 - [LG webOS 测试版 `.ipk`](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.207-test.27)
-- [Linux x86_64 AppImage 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.206-test.1)
+- [Linux x86_64 AppImage 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.207-test.1)
 - [桌面版下载（macOS / Windows）](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.207)
 
 Android TV 和 webOS 的“找剧”支持收藏手机扫码页。手机与电视在同一局域网时，可以重复发送剧名。
@@ -51,7 +51,7 @@ Android 5 兼容版适用 Android 5.0/5.1，保留 HTML5 优先及可选 Media3 
 
 ## Linux
 
-[Linux x86_64 AppImage 0.2.206 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.206-test.1) 依赖系统 WebKitGTK、GTK 3、GStreamer 及 HEVC/AAC 解码插件。下载后为文件增加执行权限，再运行 AppImage。
+[Linux x86_64 AppImage 0.2.207 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.207-test.1) 依赖系统 WebKitGTK、GTK 3、GStreamer 及 HEVC/AAC 解码插件。下载后为文件增加执行权限，再运行 AppImage。
 
 ## 更新与反馈
 
