@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 205,
-  "version_name": "0.2.206",
+  "version_code": 206,
+  "version_name": "0.2.207",
   "min_sdk": 21,
-  "size": 31570920,
-  "sha256": "e64f8b34c3cf9483447c9a1ee9e49c74d1d4b84c426e292fc0986c6cf9b5c3af",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.206/hongguo-tv-android5-0.2.206.apk",
-  "release_notes": "# 红果短剧 v0.2.206\n\n- #387：普通关键词搜索增加预约榜匹配结果，保持已有搜索和播放；点击可预约新剧/新季整行或预约按钮即可预约，不再触发播放。\n- #385：预约提交后核对云端列表，未确认时可核对而不重复写入；预约榜加载失败显示原因并支持重试。\n- #384：电视扫码登录改用左右布局，修复低分辨率二维码显示不完整。\n- #388：限制长期连续播放的磁盘、内存缓存与解密缓冲占用，增加资源诊断。已通过模拟压力测试，尚需反馈者真机长时间复测。\n- TV 排行榜仅滚动结果区域，顶部筛选和左侧导航固定。\n- Android 标准、MPV、Android 5 兼容三种安装包保留 ARM64、ARMv7 和 x86_64。",
-  "published_at": "2026-12-26T16:57:26.871998+00:00"
+  "size": 31581662,
+  "sha256": "86d2309597b7797d9aeaf53432811ec9274cfb5371ec88ec409d02504d59edd7",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.207/hongguo-tv-android5-0.2.207.apk",
+  "release_notes": "# 红果短剧 v0.2.207\n\n- 自动清晰度改为优先 1080P，无合适档位时回退，手动清晰度选择保持不变。\n- Android 标准版默认原生 Media3 优先，保留 HTML5 手动选择及有界回退；已保存的播放方式不被覆盖，Android 5 兼容版仍默认 HTML5。\n- 改善 HEVC 硬件解码优先级及 MPV 缩放滤镜，避免无必要的软件解码和粗略缩放。\n- 同剧下一集完整预取时，Media3 原生队列直切；HTML5 保留上一帧至新画面就绪，避免过渡黑闪；未准备好时仍使用原有预览遮罩。\n- MPV 保留下一集预览图遮罩，正式版硬解快速换源仅限已验证的 NVIDIA SHIELD（darcy、Android 11、同编码同尺寸 HEVC 1080P、实际 mediacodec-copy、完整预取且健康播放器）；其他设备/格式或失败使用原有流程。\n- 117 测试版同剧实测：Media3 132ms，HTML5 293–447ms，MPV 316–328ms；后两者静音录屏抽查未发现黑闪。不同电视、网络和片源效果可能不同。\n- Android 三种安装包继续支持 ARM64、ARMv7 和 x86_64；桌面和 webOS/Linux 测试渠道同步版本。",
+  "published_at": "2026-12-28T04:27:26.991060+00:00"
 }
