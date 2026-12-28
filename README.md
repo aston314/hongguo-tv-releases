@@ -16,10 +16,10 @@
 
 ## 当前版本
 
-- [Android TV 最新正式版本](https://github.com/aston314/hongguo-tv-releases/releases/tag/v0.2.206)
-- [LG webOS 测试版 `.ipk`](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.206-test.27)
+- [Android TV 最新正式版本](https://github.com/aston314/hongguo-tv-releases/releases/tag/v0.2.207)
+- [LG webOS 测试版 `.ipk`](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.207-test.27)
 - [Linux x86_64 AppImage 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.206-test.1)
-- [桌面版下载（macOS / Windows）](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.206)
+- [桌面版下载（macOS / Windows）](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.207)
 
 Android TV 和 webOS 的“找剧”支持收藏手机扫码页。手机与电视在同一局域网时，可以重复发送剧名。
 
@@ -33,21 +33,21 @@ Android TV 和 webOS 的“找剧”支持收藏手机扫码页。手机与电�
 
 | 版本 | 下载文件 | 播放方式 |
 | --- | --- | --- |
-| 标准版 | `hongguo-tv-0.2.206.apk` | 默认 HTML5 播放，可在设置中选择原生播放器优先 |
-| MPV 版 | `hongguo-tv-mpv-0.2.206.apk` | MPV 自动解码，可手动选择软件解码 |
-| Android 5 兼容版 | `hongguo-tv-android5-0.2.206.apk` | 默认 HTML5 播放，可在设置中选择原生播放器优先 |
+| 标准版 | `hongguo-tv-0.2.207.apk` | 默认原生 Media3 优先，可手动选择 HTML5 优先；失败尝试另一方式 |
+| MPV 版 | `hongguo-tv-mpv-0.2.207.apk` | MPV 自动解码，可手动选择软件解码 |
+| Android 5 兼容版 | `hongguo-tv-android5-0.2.207.apk` | 默认 HTML5 播放，可在设置中选择原生播放器优先 |
 
 三个 APK 支持同一组 Android ABI，使用独立包名，可以同时安装，但账号、历史和设置分别保存。
 
-Android 5 兼容版适用 Android 5.0/5.1，沿用标准版播放方式。已安装旧 Android 5 测试包的用户首次需手动覆盖安装，此后可使用独立在线更新；不承诺适配所有老电视固件与解码器。
+Android 5 兼容版适用 Android 5.0/5.1，保留 HTML5 优先及可选 Media3 的旧默认策略。已安装旧 Android 5 测试包的用户首次需手动覆盖安装，此后可使用独立在线更新；不承诺适配所有老电视固件与解码器。
 
 ## 桌面版
 
-[桌面版 0.2.206](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.206) 提供 macOS 通用 ZIP 和 Windows x64 ZIP，并支持小窗播放，横竖屏自动适配，拖动缩放保持视频比例。本版增加搜索可预约新剧、修复预约核对和榜单加载，优化长期播放资源占用与扫码登录。macOS 需要 11 或更高版本；Windows 需要 Microsoft Edge WebView2 Runtime，默认播放 HEVC 依赖系统 HEVC Video Extensions；如仍无法播放，可在“设置 → 播放解码”选择“CPU 软解（WASM）”，下次播放或切集生效。软解支持 HEVC/H.264，不支持 ByteVC2，流畅度取决于 CPU，倍速暂时会改变音调。
+[桌面版 0.2.207](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.207) 提供 macOS 通用 ZIP 和 Windows x64 ZIP，并支持小窗播放，横竖屏自动适配，拖动缩放保持视频比例。本版自动清晰度优先 1080P（无合适档位时回退），保留手动清晰度选择。macOS 需要 11 或更高版本；Windows 需要 Microsoft Edge WebView2 Runtime，默认播放 HEVC 依赖系统 HEVC Video Extensions；如仍无法播放，可在“设置 → 播放解码”选择“CPU 软解（WASM）”，下次播放或切集生效。软解支持 HEVC/H.264，不支持 ByteVC2，流畅度取决于 CPU，倍速暂时会改变音调。
 
 ## webOS
 
-[webOS 0.2.206 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.206-test.27) 需要 LG Developer Mode 和 webOS 开发工具安装。它是同一应用版本的独立测试构建，使用现有 HTML5 播放流程，属于测试版渠道。
+[webOS 0.2.207 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.207-test.27) 需要 LG Developer Mode 和 webOS 开发工具安装。它是同一应用版本的独立测试构建，使用现有 HTML5 播放流程，属于测试版渠道。
 
 ## Linux
 
