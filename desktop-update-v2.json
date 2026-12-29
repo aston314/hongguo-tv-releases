@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.210",
-  "version_code": 145,
-  "release_notes": "# 红果短剧桌面版 0.2.210（macOS / Windows）\n\n- 同步打赏页及咖啡 SVG、片尾追更等待提示、评论输入焦点修复。\n- 保留原有桌面播放、云同步及验证更新机制。",
+  "version_name": "0.2.211",
+  "version_code": 146,
+  "release_notes": "# 红果短剧桌面版 0.2.211（macOS / Windows）\n\n- 同步打赏页及咖啡 SVG、片尾追更等待提示、评论输入焦点修复。\n- 保留原有桌面播放、云同步及验证更新机制。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.210-macos-universal.zip",
-      "size": 26531545,
-      "sha256": "ee7569cc268e2039e4843184d56de04218c250c3adf4be71ba11331cbb163bf6",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.210/hongguo-desktop-0.2.210-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.211-macos-universal.zip",
+      "size": 26531969,
+      "sha256": "97e67fee5c08ecb6e63a05cae8746865ca27a0f93e94472c8702a23c19b9afa2",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.211/hongguo-desktop-0.2.211-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.210-windows-x64.zip",
-      "size": 32919319,
-      "sha256": "9f32e6669db8a5199e4c59763f493e4530839bcce8b84157659e2df54f945d45",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.210/hongguo-desktop-0.2.210-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.211-windows-x64.zip",
+      "size": 32918975,
+      "sha256": "e2198f73745519ee817e6caba01d415e2434bdb78acac2b48d8a5b8174c27b6e",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.211/hongguo-desktop-0.2.211-windows-x64.zip"
     }
   }
 }
