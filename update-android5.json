@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 209,
-  "version_name": "0.2.210",
+  "version_code": 210,
+  "version_name": "0.2.211",
   "min_sdk": 21,
-  "size": 31727923,
-  "sha256": "e616bf9bfd1c60466abb5dc4fde4fbad0e0c0c5bfa0243c7b42bd8663aeba2c7",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.210/hongguo-tv-android5-0.2.210.apk",
-  "release_notes": "# 红果短剧 v0.2.210\n\n- 桌面播放器评论输入框支持自然键盘方向移动、发送以及 Escape 关闭侧栏，保留原有回复逻辑。\n- 打赏页去掉冗余的顶部感谢文字，让二维码及焦点完整可见；打赏入口统一使用咖啡杯 SVG 图标，保留原主题和支付二维码。\n- 片尾追更立即显示转圈和「正在追更…」，避免无反馈与重复提交；仍需服务端确认成功才关闭，失败可重试。\n- 保留原有账号、收藏、追更、观看进度和播放器机制。Android 标准、MPV、Android5，macOS/Windows，以及 webOS/Linux 测试渠道同步。",
-  "published_at": "2026-12-29T12:18:09.221271+00:00"
+  "size": 31728122,
+  "sha256": "a0a9047a68120059ad80d9c6aae91ecfe95ebc575dfd6c95bb445eef87d3d0ee",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.211/hongguo-tv-android5-0.2.211.apk",
+  "release_notes": "# 红果短剧 v0.2.211\n\n- 追更列表统一收藏页的海报比例、列数、间距及焦点效果，去掉厚重底框，标题与进度状态紧凑显示。\n- 打赏页适配短屏电视，完整显示两张二维码、焦点框与底部感谢文字，保留原二维码与放大操作。\n- 保留 v0.2.210 的评论输入焦点、片尾追更提交反馈及其他修复，不改变账号与观看记录。",
+  "published_at": "2026-12-29T12:50:33.662660+00:00"
 }
