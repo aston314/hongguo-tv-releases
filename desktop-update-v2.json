@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.207",
-  "version_code": 142,
-  "release_notes": "# 红果短剧桌面版 0.2.207（macOS / Windows）\n\n- 自动清晰度优先 1080P，无合适档位时回退，保留手动清晰度。\n- 同步共享播放代码；Android 专属 Media3、MPV 和 HTML5 过渡策略不改变桌面播放器。",
+  "version_name": "0.2.208",
+  "version_code": 143,
+  "release_notes": "# 红果短剧桌面版 0.2.208（macOS / Windows）\n\n- 多账号与访客切换、推荐续刷去重、真实追更及片尾相关推荐30秒倒计时；保留原有观看记录。\n- 系统设置新增视频缓存占用、目录管理和闲置缓存清理，不删除账号与观看数据。Windows 跨运行缓存租约修复、播放防休眠（#146）。\n- 保留原有桌面播放方式与更新机制，真实账号及具体设备仍需验收。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.207-macos-universal.zip",
-      "size": 26400312,
-      "sha256": "c8001f2bfed238a08091d1bfeac8a4123eaaa300cac74dd0b24c7bd4f01cd03c",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.207/hongguo-desktop-0.2.207-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.208-macos-universal.zip",
+      "size": 26525475,
+      "sha256": "99a87be9e1983a2f5a5972b618d5f259768ca04f805bed8b9efb72850d33f1f1",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.208/hongguo-desktop-0.2.208-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.207-windows-x64.zip",
-      "size": 32853269,
-      "sha256": "a38595912dc5e9006b9f3d9e4699f010375ca2f9af5a44614e6413b938c1a430",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.207/hongguo-desktop-0.2.207-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.208-windows-x64.zip",
+      "size": 32916111,
+      "sha256": "88e55016e1a2ff0d9dc31e3d1b197e2bcf2b3079564dfbf7a7ff040be028db83",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.208/hongguo-desktop-0.2.208-windows-x64.zip"
     }
   }
 }
