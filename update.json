@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "standard",
   "package_name": "rocks.aston.hongguotv",
-  "version_code": 208,
-  "version_name": "0.2.209",
+  "version_code": 209,
+  "version_name": "0.2.210",
   "min_sdk": 23,
-  "size": 31720618,
-  "sha256": "739dda91d264fc02114412e78842d8ba57f5f9e97b260527a57837f8729c7aa2",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.209/hongguo-tv-0.2.209.apk",
-  "release_notes": "# 红果短剧 v0.2.209\n\n- 我的账号：拆分账号管理、扫码/手机号登录及访客，保存账号优先展示；切换或登录成功返回原页面，取消新增账号恢复原账号。上下焦点与滚动边缘完整显示，保留各账号原有记录。\n- 搜索、排行榜、上新日历、追更、收藏及观看记录等空状态取消虚线框，简化提示，保留必要操作与真实错误提示。\n- 系统与诊断更新角标和公告圆点跟分类文字居中对齐，不再贴在右下角。\n- 播放器一级评论及展开的回复复用弹幕本地表情图片，完整保留长评论与未知表情。\n- 评论侧栏从任意评论行按左键直接进入新评论输入框；上下仍浏览评论，输入框上移恢复原评论位置，下移到发送按钮，无需等所有分页加载完；紧凑底部留白及状态提示。\n- 榜单雷达刷新按钮可用遥控器；540p 官方/飙升榜末列完整可读。修复新剧推荐、上新日历、预约榜首次加载失败时重试不可达和残留加载文案，保留已加载数据及焦点。\n- 全平台统一共享界面修复。Android 标准、MPV、Android5，以及 macOS/Windows 正式版和 webOS/Linux 测试渠道同步。\n- 回归使用合成账号、评论与故障数据；不声称已完成真实账号读写及各目标硬件的全面验收。",
-  "published_at": "2026-12-29T00:56:44.139131+00:00"
+  "size": 31723154,
+  "sha256": "042a6530a530749414c013a07cc73b2a3a8d38cee09bce40200048daabdef60f",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.210/hongguo-tv-0.2.210.apk",
+  "release_notes": "# 红果短剧 v0.2.210\n\n- 桌面播放器评论输入框支持自然键盘方向移动、发送以及 Escape 关闭侧栏，保留原有回复逻辑。\n- 打赏页去掉冗余的顶部感谢文字，让二维码及焦点完整可见；打赏入口统一使用咖啡杯 SVG 图标，保留原主题和支付二维码。\n- 片尾追更立即显示转圈和「正在追更…」，避免无反馈与重复提交；仍需服务端确认成功才关闭，失败可重试。\n- 保留原有账号、收藏、追更、观看进度和播放器机制。Android 标准、MPV、Android5，macOS/Windows，以及 webOS/Linux 测试渠道同步。",
+  "published_at": "2026-12-29T12:18:07.926440+00:00"
 }
