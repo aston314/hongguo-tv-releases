@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.211",
-  "release_tag": "webos-v0.2.211-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.211-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.211\n\n- 同步打赏页及咖啡 SVG、片尾追更等待提示、评论输入焦点修复。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
-  "artifact_name": "hongguo-webos-0.2.211-test.27.ipk",
-  "artifact_size": 2810896,
-  "artifact_sha256": "6833cc1db55d63fd0593a32a41e579ebd1658da86d52d77c842fc7ddab304270"
+  "version_name": "0.2.212",
+  "release_tag": "webos-v0.2.212-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.212-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.212\n\n- 优化更新清单探测与成功线路有效期、下载失败自动回退。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
+  "artifact_name": "hongguo-webos-0.2.212-test.27.ipk",
+  "artifact_size": 2812126,
+  "artifact_sha256": "78dc8a883019a386a68ec39449dc34e1544e70ea03fa779ca6af3225c79b75a6"
 }
