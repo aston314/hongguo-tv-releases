@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.208",
-  "release_tag": "webos-v0.2.208-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.208-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.208\n\n- 实验性单播放器 MSE 连续播放和可配置预下载（1–3集或关闭）、缓存预热及短暂缓冲提示抑制；保留 HTML5 安全回退。\n- OLED 集数角标默认左下无背景、位置可选，461 逐层返回和退出清理、启动器图标优化。\n- 多账号切换和自动云同步、动态推荐续刷去重、真实追更、官网相关推荐与30秒片尾倒计时。\n- webOS 仍是测试渠道，LG C4 等电视需实机验收；不保证零延迟或全部片源无缝。",
-  "artifact_name": "hongguo-webos-0.2.208-test.27.ipk",
-  "artifact_size": 2807394,
-  "artifact_sha256": "cdd870c83620140c14e5e01c222d5bc5c1b2c03756e1bdb3f1d5e5bddca9064d"
+  "version_name": "0.2.209",
+  "release_tag": "webos-v0.2.209-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.209-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.209\n\n- 同步多账号与访客切换、简洁空状态、设置更新角标和评论侧栏焦点/表情。\n- 榜单雷达低分辨率显示和新剧失败重试路径修复。\n- 保留 v0.2.208 实验性单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需 LG C4 等电视实机验收。",
+  "artifact_name": "hongguo-webos-0.2.209-test.27.ipk",
+  "artifact_size": 2809844,
+  "artifact_sha256": "88e7cb80d56ab5da372364e098d1161435c44c41fe2a7d0d1871ef80d8a7969e"
 }
