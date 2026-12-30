@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 161,
-  "version_name": "0.2.211",
+  "version_code": 162,
+  "version_name": "0.2.212",
   "min_sdk": 23,
-  "size": 49690638,
-  "sha256": "ee8f7f7b4d63fa3a8805695dce56117cb8f340bfc1c5c4e52783f28547efbfed",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.211/hongguo-tv-mpv-0.2.211.apk",
-  "release_notes": "# 红果短剧 v0.2.211\n\n- 追更列表统一收藏页的海报比例、列数、间距及焦点效果，去掉厚重底框，标题与进度状态紧凑显示。\n- 打赏页适配短屏电视，完整显示两张二维码、焦点框与底部感谢文字，保留原二维码与放大操作。\n- 保留 v0.2.210 的评论输入焦点、片尾追更提交反馈及其他修复，不改变账号与观看记录。",
-  "published_at": "2026-12-29T12:50:33.135638+00:00"
+  "size": 49695931,
+  "sha256": "0c6577311464bd1225de0792013d6170d2d59f09211c9ab473eb82f3a415dbaa",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.212/hongguo-tv-mpv-0.2.212.apk",
+  "release_notes": "# 红果短剧 v0.2.212\n\n- 优化 Android、桌面、webOS 和 Linux 更新代理选择：根据真实、有效响应动态选择线路，区分检查与下载线路，保留近期成功线路。\n- 下载连接或首字节超时、持续低速、校验失败时自动尝试剩余代理，最后回退 GitHub 直连；手动直连选择不变。\n- 保留签名、版本及 SHA256 校验与用户数据，不改变现有播放规则和画质设置。",
+  "published_at": "2026-12-29T23:58:37.613695+00:00"
 }
