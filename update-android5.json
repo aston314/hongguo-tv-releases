@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 211,
-  "version_name": "0.2.212",
+  "version_code": 212,
+  "version_name": "0.2.213",
   "min_sdk": 21,
-  "size": 31733661,
-  "sha256": "a762359edd1177a3182a090db38b7d25767d732773edf6d00629828d1d4e5de3",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.212/hongguo-tv-android5-0.2.212.apk",
-  "release_notes": "# 红果短剧 v0.2.212\n\n- 优化 Android、桌面、webOS 和 Linux 更新代理选择：根据真实、有效响应动态选择线路，区分检查与下载线路，保留近期成功线路。\n- 下载连接或首字节超时、持续低速、校验失败时自动尝试剩余代理，最后回退 GitHub 直连；手动直连选择不变。\n- 保留签名、版本及 SHA256 校验与用户数据，不改变现有播放规则和画质设置。",
-  "published_at": "2026-12-29T23:58:38.140414+00:00"
+  "size": 31780293,
+  "sha256": "703897edbfe6cf6a18ce63e0bcf54222864e3809832d9675f7dbf1642e10e29f",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.213/hongguo-tv-android5-0.2.213.apk",
+  "release_notes": "# 红果短剧 v0.2.213\n\n- 修正 Android Media3 正常倍速播放被误判为播放时钟异常的问题，保留时钟保护。\n- MPV 实际软件解码且超过 1 倍速时启用针对性的丢帧策略，减轻持续音画偏差；常速、硬解及手动解码选择不变。不承诺所有低性能设备高倍速流畅。\n- 新增真实缓冲进度显示，播放器未提供可靠缓冲时间时隐藏对应进度，不将磁盘缓存作为缓冲进度。\n- 新增 10%–100% 弹幕不透明度设置和实时预览，保留默认显示效果。\n- 优化 Android 原生 Media3 当前播放的连续顺序读取：首段仍为原小窗，只有已确认当前会话尝试有界的大段流式读取，异常从实际输出位置回到原小窗，保留资源身份校验、取消及原预取；其他平台与播放方式不改。\n- 保留原有播放设置、账户历史和签名更新流程。",
+  "published_at": "2026-12-30T13:16:43.388096+00:00"
 }
