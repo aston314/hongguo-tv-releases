@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 210,
-  "version_name": "0.2.211",
+  "version_code": 211,
+  "version_name": "0.2.212",
   "min_sdk": 21,
-  "size": 31728122,
-  "sha256": "a0a9047a68120059ad80d9c6aae91ecfe95ebc575dfd6c95bb445eef87d3d0ee",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.211/hongguo-tv-android5-0.2.211.apk",
-  "release_notes": "# 红果短剧 v0.2.211\n\n- 追更列表统一收藏页的海报比例、列数、间距及焦点效果，去掉厚重底框，标题与进度状态紧凑显示。\n- 打赏页适配短屏电视，完整显示两张二维码、焦点框与底部感谢文字，保留原二维码与放大操作。\n- 保留 v0.2.210 的评论输入焦点、片尾追更提交反馈及其他修复，不改变账号与观看记录。",
-  "published_at": "2026-12-29T12:50:33.662660+00:00"
+  "size": 31733661,
+  "sha256": "a762359edd1177a3182a090db38b7d25767d732773edf6d00629828d1d4e5de3",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.212/hongguo-tv-android5-0.2.212.apk",
+  "release_notes": "# 红果短剧 v0.2.212\n\n- 优化 Android、桌面、webOS 和 Linux 更新代理选择：根据真实、有效响应动态选择线路，区分检查与下载线路，保留近期成功线路。\n- 下载连接或首字节超时、持续低速、校验失败时自动尝试剩余代理，最后回退 GitHub 直连；手动直连选择不变。\n- 保留签名、版本及 SHA256 校验与用户数据，不改变现有播放规则和画质设置。",
+  "published_at": "2026-12-29T23:58:38.140414+00:00"
 }
