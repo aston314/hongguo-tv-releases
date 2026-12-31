@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "mpv",
   "package_name": "rocks.aston.hongguotv.mpv",
-  "version_code": 163,
-  "version_name": "0.2.213",
+  "version_code": 164,
+  "version_name": "0.2.214",
   "min_sdk": 23,
-  "size": 49742384,
-  "sha256": "aecea423b8f90f8f5f2a049ada21964fe9d63c95119d6cef3b1f2fdfcf007f3e",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.213/hongguo-tv-mpv-0.2.213.apk",
-  "release_notes": "# 红果短剧 v0.2.213\n\n- 修正 Android Media3 正常倍速播放被误判为播放时钟异常的问题，保留时钟保护。\n- MPV 实际软件解码且超过 1 倍速时启用针对性的丢帧策略，减轻持续音画偏差；常速、硬解及手动解码选择不变。不承诺所有低性能设备高倍速流畅。\n- 新增真实缓冲进度显示，播放器未提供可靠缓冲时间时隐藏对应进度，不将磁盘缓存作为缓冲进度。\n- 新增 10%–100% 弹幕不透明度设置和实时预览，保留默认显示效果。\n- 优化 Android 原生 Media3 当前播放的连续顺序读取：首段仍为原小窗，只有已确认当前会话尝试有界的大段流式读取，异常从实际输出位置回到原小窗，保留资源身份校验、取消及原预取；其他平台与播放方式不改。\n- 保留原有播放设置、账户历史和签名更新流程。",
-  "published_at": "2026-12-30T13:16:42.906083+00:00"
+  "size": 49754544,
+  "sha256": "540dd5a15e9a13d0b05caee4e2e246e99d2ddfebda4f9b4f4e53062cb7fae76b",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.214/hongguo-tv-mpv-0.2.214.apk",
+  "release_notes": "# 红果短剧 v0.2.214\n\n- 优化低内存设备长列表的海报图片驻留与隐藏页资源释放，保留完整分页、滚动位置和遥控焦点；关闭评论及时释放内容。\n- MPV 在低内存设备真正离开播放页后安全退役闲置播放器和 Surface，普通换集继续复用；改善低内存渲染及手动清晰度回退。\n- 限制过期播放恢复记录，减少后台冗余请求；下一集可选预热失败后冷却 30 秒，不影响正常切集。\n- 避免播放器同值状态及封面的重复 DOM 写入，减少无待显示弹幕时的布局读取；保留正常缓冲、进度与播放记忆。\n- Windows 更新完成后可靠打开系统下载目录，展示已校验 ZIP 的完整路径。\n- 保留 Android 5 兼容路径、播放设置、账户记录及签名更新。",
+  "published_at": "2026-12-31T01:29:25.729716+00:00"
 }
