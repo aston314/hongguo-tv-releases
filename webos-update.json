@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.213",
-  "release_tag": "webos-v0.2.213-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.213-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.213\n\n- 新增播放器真实缓冲范围显示，仅当前集连续区间。\n- 新增弹幕不透明度设置与实时预览。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
-  "artifact_name": "hongguo-webos-0.2.213-test.27.ipk",
-  "artifact_size": 2813958,
-  "artifact_sha256": "416cd9302d92ae655d648fea2ba862d2789bdd499a982e87c0a2962bc119e5f0"
+  "version_name": "0.2.214",
+  "release_tag": "webos-v0.2.214-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.214-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.214\n\n- 减少重复状态 DOM 写入和下一集预热请求，失败后短暂冷却。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
+  "artifact_name": "hongguo-webos-0.2.214-test.27.ipk",
+  "artifact_size": 2816674,
+  "artifact_sha256": "082a4266f6a0db9a6697d730484b741a73977308125f42846bb78fedbe995d9c"
 }
