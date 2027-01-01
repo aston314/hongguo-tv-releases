@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.217",
-  "version_code": 152,
-  "release_notes": "# 红果短剧桌面版 0.2.217（macOS / Windows）\n\n- 与统一主线同步版本，桌面播放器与 v0.2.216 保持相同操作及样式。",
+  "version_name": "0.2.218",
+  "version_code": 153,
+  "release_notes": "# 红果短剧桌面版 0.2.218（macOS / Windows）\n\n- 与统一主线同步版本，补充繁体中文界面翻译，桌面播放器操作及样式保持不变。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.217-macos-universal.zip",
-      "size": 26592040,
-      "sha256": "1684c730dc8a321f52bd2af6a39e9d29f181a8cd2c18e332728982772188af8f",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.217/hongguo-desktop-0.2.217-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.218-macos-universal.zip",
+      "size": 26611811,
+      "sha256": "9840cd5ac4a37a9bc1231725e6d62e7304fddc893080bdca745cf080f2af92e8",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.218/hongguo-desktop-0.2.218-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.217-windows-x64.zip",
-      "size": 32957372,
-      "sha256": "8dfb2630a291061ba777630ccccb33362b8c397726e98aa536ec9506e57ab061",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.217/hongguo-desktop-0.2.217-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.218-windows-x64.zip",
+      "size": 32965764,
+      "sha256": "ff89050d5cef85901474bf5f659872646cceda3a4310cbe0ce4163b47ee1f1de",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.218/hongguo-desktop-0.2.218-windows-x64.zip"
     }
   }
 }
