@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.216",
-  "release_tag": "webos-v0.2.216-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.216-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.216\n\n- 中央快捷键仅显示图标，保留原位置、遥控操作及左上角剧名和集数。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
-  "artifact_name": "hongguo-webos-0.2.216-test.27.ipk",
-  "artifact_size": 2819162,
-  "artifact_sha256": "d24a39f240e1089ed066752abc6cd8be5712fa9aab078119bdbc5ce32df40459"
+  "version_name": "0.2.217",
+  "release_tag": "webos-v0.2.217-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.217-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.217\n\n- 非全屏上下切剧时隐藏中央快捷键，向右恢复并聚焦全屏；再向右进入原右侧操作。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
+  "artifact_name": "hongguo-webos-0.2.217-test.27.ipk",
+  "artifact_size": 2819224,
+  "artifact_sha256": "fd36f372330d598bb394ee444fe45debccde148b932ad61aedc7cd0f137a12f9"
 }
