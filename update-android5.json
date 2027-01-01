@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 213,
-  "version_name": "0.2.214",
+  "version_code": 214,
+  "version_name": "0.2.215",
   "min_sdk": 21,
-  "size": 31791243,
-  "sha256": "39f96c73618293a1efc81a47a9808b58836022d25a04ac80520db9b44e2d2367",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.214/hongguo-tv-android5-0.2.214.apk",
-  "release_notes": "# 红果短剧 v0.2.214\n\n- 优化低内存设备长列表的海报图片驻留与隐藏页资源释放，保留完整分页、滚动位置和遥控焦点；关闭评论及时释放内容。\n- MPV 在低内存设备真正离开播放页后安全退役闲置播放器和 Surface，普通换集继续复用；改善低内存渲染及手动清晰度回退。\n- 限制过期播放恢复记录，减少后台冗余请求；下一集可选预热失败后冷却 30 秒，不影响正常切集。\n- 避免播放器同值状态及封面的重复 DOM 写入，减少无待显示弹幕时的布局读取；保留正常缓冲、进度与播放记忆。\n- Windows 更新完成后可靠打开系统下载目录，展示已校验 ZIP 的完整路径。\n- 保留 Android 5 兼容路径、播放设置、账户记录及签名更新。",
-  "published_at": "2026-12-31T01:29:26.200572+00:00"
+  "size": 31799231,
+  "sha256": "5f359888e59d4ce59647e57d11976e1592ededa0184d048c19cd347a6294f7c6",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.215/hongguo-tv-android5-0.2.215.apk",
+  "release_notes": "# 红果短剧 v0.2.215\n\n- Android TV / webOS 非全屏播放新增中央播放/暂停、进入全屏快捷键，默认采用新方式；「设置 → 播放设置 → 播放控制方式」可切回经典方式，原有控制栏保留。\n- 保留原有上下换集、返回、菜单与全屏遥控操作；缓冲、清屏或焦点离开播放区域时隐藏中央快捷键。桌面版不新增此设置或快捷键。\n- 修复 Android 全屏播放按 Home 后返回应用、缓冲期间按确认键可能意外回到列表的问题。\n- 缩窄仅图标显示的侧栏至 68px，保留展开宽度和图标尺寸。\n- Linux 小窗初始尺寸与缩放时序优化。",
+  "published_at": "2027-01-01T10:04:46.880226+00:00"
 }
