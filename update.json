@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "standard",
   "package_name": "rocks.aston.hongguotv",
-  "version_code": 216,
-  "version_name": "0.2.217",
+  "version_code": 217,
+  "version_name": "0.2.218",
   "min_sdk": 23,
-  "size": 31795700,
-  "sha256": "96e8a60b492f8ddc732f29bf6093f8b2203c17f0e5c69b4c44e11e0cb88014b4",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.217/hongguo-tv-0.2.217.apk",
-  "release_notes": "# 红果短剧 v0.2.217\n\n- Android TV / webOS 推荐页非全屏上下切剧时隐藏中央播放/全屏快捷键，不挡画面；原标题、底部控制栏与清屏行为保持不变。\n- 向右恢复快捷键并聚焦全屏，再向右进入原来的收藏等操作；OK 播放/暂停、上下切剧和经典方式保持原样。\n- 桌面端及原生播放逻辑不变。",
-  "published_at": "2027-01-01T11:23:41.006792+00:00"
+  "size": 31802341,
+  "sha256": "fa7dd933d7c765123fd3a89258edeba6d161f9930eacf0f28f2e036a8f3251f0",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.218/hongguo-tv-0.2.218.apk",
+  "release_notes": "# 红果短剧 v0.2.218\n\n- Android TV / webOS 全屏播放时，底部控制栏最右侧全屏按钮向右可聚焦评论，再用上下键移动至收藏或点赞。\n- 保留上下切剧/切集、快进快退、进度条、清屏以及非全屏中央快捷键的原有逻辑。\n- 补充繁体中文界面翻译与动态内容显示。",
+  "published_at": "2027-01-01T14:00:45.415152+00:00"
 }
