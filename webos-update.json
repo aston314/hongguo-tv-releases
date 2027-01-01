@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.214",
-  "release_tag": "webos-v0.2.214-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.214-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.214\n\n- 减少重复状态 DOM 写入和下一集预热请求，失败后短暂冷却。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
-  "artifact_name": "hongguo-webos-0.2.214-test.27.ipk",
-  "artifact_size": 2816674,
-  "artifact_sha256": "082a4266f6a0db9a6697d730484b741a73977308125f42846bb78fedbe995d9c"
+  "version_name": "0.2.215",
+  "release_tag": "webos-v0.2.215-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.215-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.215\n\n- 新增非全屏中央播放/暂停与全屏快捷键，默认开启，可切回经典操作；保留原有控件和遥控导航。\n- 缩窄仅图标显示的侧栏。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
+  "artifact_name": "hongguo-webos-0.2.215-test.27.ipk",
+  "artifact_size": 2819104,
+  "artifact_sha256": "c633839e0241fc59e7fee5143b74026804c31f19050614bdf12f836c6ca238b0"
 }
