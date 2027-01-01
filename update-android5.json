@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "android5",
   "package_name": "rocks.aston.hongguotv.android5test",
-  "version_code": 215,
-  "version_name": "0.2.216",
+  "version_code": 216,
+  "version_name": "0.2.217",
   "min_sdk": 21,
-  "size": 31799127,
-  "sha256": "0f2bc44bbc86c2fe6aec4f935fede185683ee3e84d00748db813e17f082d3352",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.216/hongguo-tv-android5-0.2.216.apk",
-  "release_notes": "# 红果短剧 v0.2.216\n\n- Android TV / webOS 非全屏中央播放/暂停、全屏快捷键仅显示图标，避免文字遮挡剧名。\n- 保持两个圆形按钮原有位置、大小、焦点和遥控操作；保留返回键下方的剧名及集数、底部控制栏和经典操作方式。\n- 桌面版界面及播放逻辑没有改变。",
-  "published_at": "2027-01-01T10:37:27.928406+00:00"
+  "size": 31800175,
+  "sha256": "dc7383a53dd018af229530129009603586f7d4fce072cee7e992c31bb3299c03",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.217/hongguo-tv-android5-0.2.217.apk",
+  "release_notes": "# 红果短剧 v0.2.217\n\n- Android TV / webOS 推荐页非全屏上下切剧时隐藏中央播放/全屏快捷键，不挡画面；原标题、底部控制栏与清屏行为保持不变。\n- 向右恢复快捷键并聚焦全屏，再向右进入原来的收藏等操作；OK 播放/暂停、上下切剧和经典方式保持原样。\n- 桌面端及原生播放逻辑不变。",
+  "published_at": "2027-01-01T11:23:42.109754+00:00"
 }
