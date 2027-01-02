@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "product": "hongguo-desktop",
-  "version_name": "0.2.218",
-  "version_code": 153,
-  "release_notes": "# 红果短剧桌面版 0.2.218（macOS / Windows）\n\n- 与统一主线同步版本，补充繁体中文界面翻译，桌面播放器操作及样式保持不变。",
+  "version_name": "0.2.219",
+  "version_code": 154,
+  "release_notes": "# 红果短剧桌面版 0.2.219（macOS / Windows）\n\n- 新增「追更 → 预约 → 系列剧」，根据观看历史展示可看的新季、续看与待上线状态。\n- 与统一主线同步版本，补充繁体中文界面翻译，桌面播放器操作及样式保持不变。",
   "packages": {
     "macos-universal": {
-      "name": "hongguo-desktop-0.2.218-macos-universal.zip",
-      "size": 26611811,
-      "sha256": "9840cd5ac4a37a9bc1231725e6d62e7304fddc893080bdca745cf080f2af92e8",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.218/hongguo-desktop-0.2.218-macos-universal.zip"
+      "name": "hongguo-desktop-0.2.219-macos-universal.zip",
+      "size": 26632009,
+      "sha256": "679652999a48412b7caa15740e1b07f4dd4914c5d76b09ae107e7ce377593b14",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.219/hongguo-desktop-0.2.219-macos-universal.zip"
     },
     "windows-amd64": {
-      "name": "hongguo-desktop-0.2.218-windows-x64.zip",
-      "size": 32965764,
-      "sha256": "ff89050d5cef85901474bf5f659872646cceda3a4310cbe0ce4163b47ee1f1de",
-      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.218/hongguo-desktop-0.2.218-windows-x64.zip"
+      "name": "hongguo-desktop-0.2.219-windows-x64.zip",
+      "size": 32971252,
+      "sha256": "6f510770d4082e1d6b39c31694af82f09f99c6858290f689012a40545121f8e6",
+      "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/desktop-v0.2.219/hongguo-desktop-0.2.219-windows-x64.zip"
     }
   }
 }
