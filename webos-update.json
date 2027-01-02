@@ -2,11 +2,11 @@
   "schema": 1,
   "platform": "webos",
   "app_id": "com.aston314.hongguo.webos",
-  "version_name": "0.2.219",
-  "release_tag": "webos-v0.2.219-test.27",
-  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.219-test.27",
-  "release_notes": "# 红果短剧 webOS 测试版 0.2.219\n\n- 新增「追更 → 预约 → 系列剧」，根据观看历史展示可看的新季、续看与待上线状态。\n- 全屏底部全屏按钮向右可进入右侧操作栏，上下选择点赞、收藏、评论；保留原切剧、切集、清屏和进度控制。补充繁体中文动态标签翻译。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
-  "artifact_name": "hongguo-webos-0.2.219-test.27.ipk",
-  "artifact_size": 2824380,
-  "artifact_sha256": "d7517b725766889a2ea73572f58be10f6fb7a4b09ecf09ecaad262e9f166e192"
+  "version_name": "0.2.220",
+  "release_tag": "webos-v0.2.220-test.27",
+  "release_url": "https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.220-test.27",
+  "release_notes": "# 红果短剧 webOS 测试版 0.2.220\n\n- 「追更 → 预约 → 发现新季」只根据已上线及待上线的个人预约发现未预约的后续季，不再检查观看历史。\n- 全屏底部全屏按钮向右可进入右侧操作栏，上下选择点赞、收藏、评论；保留原切剧、切集、清屏和进度控制。补充繁体中文动态标签翻译。\n- 保留原有单播放器 MSE、可配置预下载及 HTML5 安全回退；仍需目标电视实机验收。",
+  "artifact_name": "hongguo-webos-0.2.220-test.27.ipk",
+  "artifact_size": 2824998,
+  "artifact_sha256": "205766afc44bb6e05d6312114cf0d9a45fdaa7030cd96b738eec8cb058a75b63"
 }
