@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "standard",
   "package_name": "rocks.aston.hongguotv",
-  "version_code": 218,
-  "version_name": "0.2.219",
+  "version_code": 219,
+  "version_name": "0.2.220",
   "min_sdk": 23,
-  "size": 31826072,
-  "sha256": "52f5e45e96920d1f9a1c5bbb3b5c2e716f0db29398b240a18d6ecd1f3811cd2e",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.219/hongguo-tv-0.2.219.apk",
-  "release_notes": "# 红果短剧 v0.2.219\n\n- 在「追更 → 预约 → 系列剧」根据观看历史显示同系列作品，即使之前未开放预约，也可发现新上线的季及待上线信息。\n- 新季优先，支持直接进入现有系列剧详情、继续观看、保留原预约和追更操作。按官方系列关系及双向确认归组，不按片名猜测。\n- 已看完、待上线、未开放预约、检查失败有明确提示；按账号隔离历史与缓存，分批检查，退出页面暂停请求。\n- Android TV、桌面与 webOS 共享界面，简体、繁体和日文均已补充。保留现有切剧、切集、清屏及播放器操作。\n- 桌面诊断模式下保留无核心服务时的诊断窗口。",
-  "published_at": "2027-01-02T02:35:12.167109+00:00"
+  "size": 31831857,
+  "sha256": "4713b96edeb39691ce620f655defc97e6401d0e0522fda9067e40564e2087cf7",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.220/hongguo-tv-0.2.220.apk",
+  "release_notes": "# 红果短剧 v0.2.220\n\n- 「追更 → 预约 → 发现新季」替代原基于观看历史的系列剧入口，仅检查本人已上线、待上线的预约，发现同系列尚未预约的后续季。\n- 已上线可看、可预约、尚未开放预约分别提示；点击自动定位对应新季。不会自动预约，也不改变已有预约、追更和播放操作。\n- 两类预约完整分页后才判断漏预约，官方关系确认并精确去重；失败不虚报结果，账号独立缓存，仅在功能页内分批检查。\n- 收紧列表间距，保留遥控器焦点及返回路径，补齐简体、繁体、日文。",
+  "published_at": "2027-01-02T03:46:11.694403+00:00"
 }
