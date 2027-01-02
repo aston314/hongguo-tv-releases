@@ -2,12 +2,12 @@
   "schema": 1,
   "variant": "standard",
   "package_name": "rocks.aston.hongguotv",
-  "version_code": 219,
-  "version_name": "0.2.220",
+  "version_code": 220,
+  "version_name": "0.2.221",
   "min_sdk": 23,
-  "size": 31831857,
-  "sha256": "4713b96edeb39691ce620f655defc97e6401d0e0522fda9067e40564e2087cf7",
-  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.220/hongguo-tv-0.2.220.apk",
-  "release_notes": "# 红果短剧 v0.2.220\n\n- 「追更 → 预约 → 发现新季」替代原基于观看历史的系列剧入口，仅检查本人已上线、待上线的预约，发现同系列尚未预约的后续季。\n- 已上线可看、可预约、尚未开放预约分别提示；点击自动定位对应新季。不会自动预约，也不改变已有预约、追更和播放操作。\n- 两类预约完整分页后才判断漏预约，官方关系确认并精确去重；失败不虚报结果，账号独立缓存，仅在功能页内分批检查。\n- 收紧列表间距，保留遥控器焦点及返回路径，补齐简体、繁体、日文。",
-  "published_at": "2027-01-02T03:46:11.694403+00:00"
+  "size": 31832699,
+  "sha256": "aca84e37bf28af55ae69652361bbafc70a55070f58b0c102a50cebd6f0d14895",
+  "download_url": "https://github.com/aston314/hongguo-tv-releases/releases/download/v0.2.221/hongguo-tv-0.2.221.apk",
+  "release_notes": "# 红果短剧 v0.2.221\n\n- 修复「追更 → 预约 → 发现新季」在真实预约多页情况下误报读取失败：官方首批提供准确总数，后续页的零值仅为占位。保留首批总数，完整遍历两类列表后仍严格确认唯一条数、游标及账号一致性。\n- 修复预约列表翻页后「已上线 / 待上线」数量被续页占位值错误重置为零。\n- 以真实账号的108部已上线、34部待上线共8页只读数据验证；抽样24个预约剧目录成功，发现未预约后续季。未读取观看历史、未提交真实预约。\n- 保留原有播放和追更操作、海报详情样式以及三语支持。",
+  "published_at": "2027-01-02T04:16:36.042432+00:00"
 }
